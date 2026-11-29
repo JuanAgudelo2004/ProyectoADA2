@@ -1,5 +1,0 @@
-instancia,centros,zonas,tipos,rutas,solver,modelo,variables,enteras,binarias,restricciones,tiempo_s,estado,objetivo,cobertura_pct,cobertura_pond_pct,no_atendida,costo,violaciones,gap,tiempo_limite
-grande,8,24,7,161,CBC,PLEM,962,816,0,394,30.0791,Factible,353505.7755,65.7,78.66,54994.0,66703.04,0,0.0,30
-grande,8,24,7,161,CBC,PLEM,962,816,0,394,0.4548,Óptima,353505.7755,65.7,78.66,54994.0,66703.17,0,1e-06,30
-grande,8,24,7,161,CBC,PLEM,962,816,0,394,0.1775,Óptima,353494.6656,65.72,78.66,54964.0,66701.53,0,0.0001,30
-grande,8,24,7,161,CBC,PLEM,962,816,0,394,0.043,Óptima,353420.0622,65.71,78.64,54973.0,66675.76,0,0.01,30
