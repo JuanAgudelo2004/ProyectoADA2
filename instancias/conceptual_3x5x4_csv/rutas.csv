@@ -1,0 +1,15 @@
+origen,destino,disponible,costo,capacidad,envio_minimo,tipos_excluidos
+Centro Norte,Barrio El Retiro,si,2,200,0,
+Centro Norte,Vereda La Esperanza,si,4.5,120,0,
+Centro Norte,Comuna Norte,si,3,220,0,
+Centro Norte,Albergue Central,si,5,100,0,
+Centro Norte,Corregimiento Rivera,si,7.5,90,10,
+Centro Sur,Barrio El Retiro,no,3,150,0,
+Centro Sur,Vereda La Esperanza,si,2.5,130,0,
+Centro Sur,Comuna Norte,si,6,100,0,
+Centro Sur,Albergue Central,si,3.5,120,0,
+Centro Sur,Corregimiento Rivera,si,4,140,0,
+Centro Occidente,Barrio El Retiro,si,5.5,100,0,
+Centro Occidente,Vereda La Esperanza,si,6.5,80,0,Kit primera infancia
+Centro Occidente,Comuna Norte,si,2,150,0,
+Centro Occidente,Corregimiento Rivera,si,3,100,0,

@@ -1,0 +1,501 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage[scaled=.90]{helvet}
+\usepackage{courier}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx,float,booktabs,longtable,array,tabularx,multirow}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{microtype}
+\usepackage{amsthm}
+
+\renewcommand{\contentsname}{Contenido}
+\renewcommand{\figurename}{Figura}
+\renewcommand{\tablename}{Tabla}
+\renewcommand{\refname}{Referencias}
+\renewcommand{\abstractname}{Resumen}
+\captionsetup{font=small,labelfont=bf}
+\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily Distribución de ayudas humanitarias}
+\fancyhead[R]{\small\sffamily Análisis y Diseño de Algoritmos II}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\code}[1]{{\small\texttt{#1}}}
+\theoremstyle{plain}
+\newtheorem{proposicion}{Proposición}
+\renewcommand{\proofname}{Demostración}
+
+\begin{document}
+
+% ------------------------------------------------------------------ PORTADA
+\begin{titlepage}
+\centering
+\vspace*{2.2cm}
+{\sffamily\large Análisis y Diseño de Algoritmos II\par}
+\vspace{0.4cm}
+{\sffamily\large Proyecto final\par}
+\vspace{1.6cm}
+{\sffamily\bfseries\Huge Sistema de Optimización\\[6pt] para la Distribución de\\[6pt] Ayudas Humanitarias\par}
+\vspace{1.0cm}
+{\sffamily\Large Informe técnico\par}
+\vspace{2.2cm}
+\begin{tabular}{rl}
+\textbf{Integrantes:} & [Nombre completo 1] \\
+ & [Nombre completo 2] \\
+ & [Nombre completo 3] \\[8pt]
+\textbf{Docente:} & [Nombre del docente] \\
+\textbf{Fecha:} & 28 de noviembre de 2026
+\end{tabular}
+\vfill
+{\small Modelo de programación lineal entera mixta construido automáticamente y resuelto con HiGHS / CBC desde una aplicación con interfaz gráfica.\par}
+\end{titlepage}
+
+\begin{abstract}
+Este documento describe el diseño, la implementación y la evaluación de un software de apoyo a la toma de decisiones para repartir ayudas humanitarias en una emergencia. A partir de los datos de un escenario (centros de almacenamiento, tipos de ayuda, zonas afectadas, prioridades y rutas), la aplicación valida la información, \emph{construye automáticamente} un modelo de programación lineal entera mixta (PLEM), lo resuelve con un solver y presenta la distribución propuesta junto con indicadores de cobertura, costo e inventario remanente. El modelo maximiza la cobertura ponderada por prioridad y población, admite demanda parcialmente insatisfecha y incorpora siete restricciones adicionales justificadas (reserva de inventario, cobertura mínima, envío mínimo por ruta, presupuesto, carga global, exclusiones por ruta e importancia por tipo de ayuda). Se reportan experimentos con instancias pequeña, mediana, grande y muy grande, un análisis de escalabilidad, la brecha de la relajación lineal y un análisis manual de Branch and Bound sobre una instancia reducida cuyo resultado coincide con el entregado por el software.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+% ================================================================== 1
+\section{Descripción del problema}
+Durante una emergencia existen varios centros de almacenamiento con inventarios limitados, zonas afectadas con necesidades heterogéneas, rutas que pueden estar habilitadas o bloqueadas y capacidades de transporte restringidas. Decidir \emph{cuánto de cada ayuda enviar desde cada centro hacia cada zona} no es trivial: normalmente los recursos no alcanzan para cubrir toda la demanda, de modo que hay que decidir quién recibe qué y quién queda sin cubrir, respetando prioridades y límites operativos.
+
+El objetivo del proyecto es construir una aplicación con interfaz gráfica que reciba un escenario de emergencia (por ingreso manual o por archivos), construya internamente un modelo de optimización, utilice un solver y entregue una propuesta de distribución que \textbf{maximice la cobertura de las necesidades de la población afectada} teniendo en cuenta disponibilidad, prioridades, capacidades, costos y restricciones operativas. El sistema es \emph{genérico}: el número de centros, zonas y tipos de ayuda, los niveles de prioridad y todas las capacidades son datos, no están escritos en el código.
+
+El flujo conceptual que sigue el software es
+\[
+\text{Datos del escenario}\;\rightarrow\;\text{Modelo matemático}\;\rightarrow\;\text{Solver}\;\rightarrow\;\text{Solución}\;\rightarrow\;\text{Interpretación}.
+\]
+
+% ================================================================== 2
+\section{Supuestos}
+\begin{enumerate}[label=\textbf{S\arabic*.}]
+\item \textbf{Decisión estática.} Se planifica una sola ronda de distribución; no hay dinámica temporal ni reposición de inventarios.
+\item \textbf{Datos determinísticos.} Inventarios, demandas, capacidades y costos son conocidos con certeza.
+\item \textbf{Rutas directas.} Cada envío va de un centro a una zona; no hay transbordo entre centros ni entre zonas. Una zona puede recibir desde varios centros (el flujo puede dividirse).
+\item \textbf{Costo proporcional.} El costo de transporte es proporcional a la carga enviada (costo por unidad de carga de cada ruta). No hay costos fijos de apertura de ruta.
+\item \textbf{Unidades de carga.} Las capacidades de despacho y de ruta se expresan en \emph{unidades de carga}. Cada tipo de ayuda tiene un \emph{peso de carga} $w_t>0$ que convierte sus unidades en carga (p.~ej. un litro de agua pesa $0{,}05$ y un kit de mercado $1{,}0$). Con $w_t=1$ para todo $t$ se recupera el caso simple de capacidades en unidades.
+\item \textbf{Divisibilidad.} Una ayuda \emph{indivisible} (kits, carpas) sólo puede enviarse en cantidades enteras; una \emph{divisible} (litros, kilogramos) admite cantidades reales.
+\item \textbf{Prioridad.} La prioridad es un atributo de la zona y se traduce en un peso numérico $\pi$ definido por el usuario en una tabla (por defecto: Crítica 4, Alta 3, Media 2, Baja 1). Adicionalmente, cada tipo de ayuda tiene una importancia $\alpha_t>0$ (por defecto 1).
+\item \textbf{Población.} La población afectada $n_z$ de cada zona es un dato del escenario que escala el valor de cubrir sus necesidades.
+\item \textbf{Centros inactivos.} Un centro inactivo no despacha y su inventario no cuenta como disponibilidad.
+\item \textbf{Sin geografía.} No se usan mapas; los costos de ruta son datos de entrada. Los escenarios sintéticos generan costos a partir de distancias en un plano abstracto.
+\item \textbf{Sin pérdidas ni tiempos.} No se modelan daños, pérdidas durante el transporte ni tiempos de viaje.
+\end{enumerate}
+
+% ================================================================== 3
+\section{Modelo matemático}
+\subsection{Conjuntos e índices}
+\begin{center}
+\begin{tabular}{@{}lp{12.3cm}@{}}
+\toprule
+\textbf{Símbolo} & \textbf{Significado} \\ \midrule
+$C$, índice $c$ & Centros de almacenamiento \emph{activos}. \\
+$Z$, índice $z$ & Zonas afectadas (grupos caracterizados de población). \\
+$T$, índice $t$ & Tipos de ayuda humanitaria. $T^{I}\subseteq T$: indivisibles; $T^{D}=T\setminus T^{I}$: divisibles. \\
+$R\subseteq C\times Z$ & Rutas \emph{disponibles} (existen y no están bloqueadas). \\
+$E_{cz}\subseteq T$ & Tipos de ayuda excluidos en la ruta $(c,z)$ (incompatibilidades). \\
+$A$ & Conjunto de \emph{arcos factibles}: $A=\{(c,z,t): (c,z)\in R,\ t\notin E_{cz},\ d_{zt}>0,\ b_{ct}>0\}$. \\
+$N$ & Necesidades: $N=\{(z,t): d_{zt}>0\}$. \\
+$R^{L}\subseteq R$ & Rutas con envío mínimo positivo ($L_{cz}>0$). \\
+\bottomrule
+\end{tabular}
+\end{center}
+Los arcos $(c,z,t)\notin A$ no generan variable: una ruta bloqueada, un tipo excluido, una necesidad nula o un inventario agotado equivalen a fijar $x_{czt}=0$, pero se omiten para reducir el tamaño del modelo.
+
+\subsection{Parámetros}
+\begin{center}
+\begin{tabular}{@{}lp{12.3cm}@{}}
+\toprule
+\textbf{Símbolo} & \textbf{Significado (unidad)} \\ \midrule
+$I_{ct}$ & Inventario del tipo $t$ en el centro $c$ (unidades). \\
+$\rho_{ct}$ & Reserva mínima de inventario que el centro debe conservar (unidades). \\
+$b_{ct}=\max\{0,I_{ct}-\rho_{ct}\}$ & Inventario \emph{despachable}. \\
+$D_c$ & Capacidad máxima de despacho del centro $c$ (unidades de carga; $+\infty$ si no hay límite). \\
+$w_t$ & Peso de carga por unidad del tipo $t$. \\
+$d_{zt}$ & Demanda de la zona $z$ por el tipo $t$ (unidades). \\
+$n_z$ & Población afectada de la zona $z$ (personas). \\
+$\pi_z$ & Peso de la prioridad de la zona $z$ (tabla de prioridades). \\
+$\alpha_t$ & Importancia del tipo $t$ (prioridad diferenciada por tipo). \\
+$\theta_z\in[0,1]$ & Cobertura mínima exigida a la zona $z$ (fracción de cada demanda). \\
+$K_{cz}$ & Capacidad de transporte de la ruta $(c,z)$ (unidades de carga; $+\infty$ si no hay límite). \\
+$\kappa_{cz}$ & Costo de transporte por unidad de carga en la ruta $(c,z)$. \\
+$L_{cz}$ & Envío mínimo (carga) si la ruta $(c,z)$ se utiliza. \\
+$B$, $\Lambda$ & Presupuesto máximo de transporte y carga total máxima (opcionales). \\
+$\lambda\ge 0$ & Peso del costo en la función objetivo. \\
+$W_{zt}=\pi_z\,\alpha_t\,n_z$ & \emph{Peso de la necesidad} $(z,t)$. \\
+$v_{zt}=W_{zt}/d_{zt}$ & \emph{Valor unitario}: beneficio de entregar una unidad del tipo $t$ a la zona $z$. \\
+$\mu_{czt}=\kappa_{cz}\,w_t$ & Costo de transportar una unidad del tipo $t$ por la ruta $(c,z)$. \\
+$\bar u_{czt}$ & Cota superior de $x_{czt}$: $\min\{b_{ct},\,d_{zt},\,K_{cz}/w_t,\,D_c/w_t\}$ (redondeada hacia abajo si $t\in T^I$). \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Variables de decisión y su dominio}
+\begin{align*}
+x_{czt} &\ge 0,\ x_{czt}\in\R \ \text{si } t\in T^{D};\qquad x_{czt}\in\Z_{\ge 0} \ \text{si } t\in T^{I};\qquad (c,z,t)\in A,\\
+u_{cz} &\in\{0,1\},\qquad (c,z)\in R^{L}.
+\end{align*}
+\begin{itemize}
+\item $x_{czt}$: unidades del tipo $t$ enviadas del centro $c$ a la zona $z$. Siempre cumple $0\le x_{czt}\le \bar u_{czt}$.
+\item $u_{cz}$: vale 1 si la ruta $(c,z)$ se usa. Sólo existe cuando alguna ruta tiene envío mínimo; es la única fuente de binarias.
+\end{itemize}
+Variables \emph{derivadas} (no son de decisión, se calculan a partir de $x$):
+\[
+y_{zt}=\sum_{c:(c,z,t)\in A}x_{czt}\quad\text{(demanda atendida)},\qquad s_{zt}=d_{zt}-y_{zt}\ge 0\quad\text{(demanda no atendida)}.
+\]
+
+\subsection{Función objetivo}
+\begin{equation}\label{eq:obj}
+\max\; Z\;=\;\underbrace{\sum_{(z,t)\in N}\pi_z\,\alpha_t\,n_z\;\frac{y_{zt}}{d_{zt}}}_{\text{cobertura ponderada}}\;-\;\lambda\underbrace{\sum_{(c,z,t)\in A}\kappa_{cz}\,w_t\,x_{czt}}_{\text{costo de transporte}}
+\end{equation}
+\textbf{Interpretación.} $y_{zt}/d_{zt}\in[0,1]$ es la fracción de la necesidad $(z,t)$ que se cubre; se multiplica por $W_{zt}=\pi_z\alpha_t n_z$, que mide cuánto \emph{vale} cubrir esa necesidad por completo: crece con la prioridad de la zona, con la importancia del tipo y con el número de personas afectadas. $Z$ puede leerse como \emph{«personas-equivalentes ponderadas atendidas»}. Como cada unidad enviada aporta $v_{zt}=\pi_z\alpha_t\,(n_z/d_{zt})$, el término $n_z/d_{zt}$ es el número de personas que se benefician por unidad entregada. El segundo término penaliza el costo de transporte con un peso pequeño $\lambda$ (ver §\ref{sec:lambda}).
+
+\textbf{Equivalencia con minimizar la demanda no atendida.} Como $\sum_{N}W_{zt}\,s_{zt}/d_{zt}=\sum_{N}W_{zt}-\sum_{N}W_{zt}\,y_{zt}/d_{zt}$ y $\sum_N W_{zt}$ es constante, maximizar la cobertura ponderada equivale a minimizar la \emph{demanda no atendida ponderada}: $\min\sum_N W_{zt}\,s_{zt}/d_{zt}$. Así la demanda no atendida queda representada matemáticamente mediante $s_{zt}=d_{zt}-y_{zt}$ y su costo de oportunidad aparece explícitamente en el objetivo.
+
+\subsubsection{Cómo influyen las prioridades y por qué (justificación matemática)}
+La prioridad entra \emph{multiplicativamente} en el beneficio marginal de cada unidad entregada: $v_{zt}=\pi_z\cdot\alpha_t\cdot n_z/d_{zt}$. Esto produce el siguiente comportamiento verificable.
+
+\begin{proposicion}[Las zonas de mayor prioridad se atienden primero]\label{prop:prio}
+Sean dos zonas $z_1,z_2$ con el mismo $\alpha_t\,n/d$ para un tipo $t$ escaso y suponga que sólo la disponibilidad de $t$ es restrictiva (sin costos). Si $\pi_{z_1}>\pi_{z_2}$, entonces en toda solución óptima $z_2$ recibe una unidad de $t$ sólo si la necesidad $(z_1,t)$ ya está cubierta por completo.
+\end{proposicion}
+\begin{proof}
+Suponga una solución factible con $y_{z_2t}>0$ e $y_{z_1t}<d_{z_1t}$. Sea $\delta=\min\{y_{z_2t},\,d_{z_1t}-y_{z_1t}\}>0$. Transferir $\delta$ unidades de $z_2$ a $z_1$ (mismo centro, que dispone del mismo inventario) conserva factibilidad y cambia el objetivo en $\delta\,(v_{z_1t}-v_{z_2t})=\delta\,\alpha_t\frac{n}{d}(\pi_{z_1}-\pi_{z_2})>0$. La solución original no era óptima. \qed
+\end{proof}
+Cuando las zonas no son idénticas, el objetivo compara los valores unitarios $v_{zt}$: una zona de prioridad Baja con muchas personas por unidad requerida puede superar a una zona Crítica con pocas; es el efecto deseado de ponderar también por población. El peso numérico de cada nivel es un parámetro (la tabla de la interfaz): con pesos $4,3,2,1$ una unidad entregada a una zona crítica «vale» cuatro veces lo que una entregada a una zona de prioridad baja con el mismo $n/d$. Si el usuario necesita prioridad \emph{estrictamente lexicográfica}, basta elegir pesos que crezcan geométricamente (p.~ej. $1,10,100,1000$). Además, con $\theta_z>0$ se garantiza un piso de atención a zonas críticas aunque su valor marginal sea bajo (restricción A1).
+
+\textbf{Por qué normalizar por $d_{zt}$.} (i) El objetivo es independiente de la unidad de medida: 100 litros de agua y 100 kits no son comparables, pero «100\,\% de la necesidad de agua» y «100\,\% de la necesidad de kits» sí. (ii) Cada necesidad aporta como máximo $W_{zt}$, de modo que ninguna ayuda «gana» sólo porque se mide en cantidades grandes. (iii) El valor máximo $\sum_N W_{zt}$ permite expresar el resultado como porcentaje de cobertura ponderada.
+
+\subsubsection{Elección del peso del costo $\lambda$}\label{sec:lambda}
+El enunciado pide privilegiar la máxima cobertura; por tanto el costo no debe «comprar» cobertura perdida. El software calcula por defecto
+\[
+\lambda=\frac{0{,}01\cdot\min_{(c,z,t)\in A}v_{zt}}{\max_{(c,z,t)\in A}\mu_{czt}}.
+\]
+Con este valor el beneficio neto de cada unidad entregada es $v_{zt}-\lambda\mu_{czt}\ge 0{,}99\,v_{\min}>0$: nunca conviene \emph{dejar sin entregar} una unidad que podría entregarse sólo por su costo; el costo actúa como criterio de desempate (elige las rutas más baratas entre soluciones de igual cobertura). El usuario puede fijar $\lambda$ manualmente: $\lambda=0$ ignora el costo y un $\lambda$ mayor intercambia cobertura por ahorro.
+
+\subsection{Restricciones}
+Todas las sumas se toman sobre los arcos de $A$ que existen.
+\begin{align}
+\sum_{z}x_{czt} &\le b_{ct} && \forall c\in C,\ t\in T \label{r:inv}\\
+\sum_{z}\sum_{t}w_t\,x_{czt} &\le D_c && \forall c\in C \label{r:desp}\\
+\sum_{t}w_t\,x_{czt} &\le K_{cz} && \forall (c,z)\in R \label{r:ruta}\\
+y_{zt}=\sum_{c}x_{czt} &\le d_{zt} && \forall (z,t)\in N \label{r:dem}\\
+x_{czt}&\ge 0 && \forall (c,z,t)\in A \label{r:nonneg}\\
+x_{czt}&\in\Z && \forall (c,z,t)\in A,\ t\in T^{I} \label{r:int}
+\end{align}
+\textbf{Adicionales (justificados en §\ref{sec:justif}):}
+\begin{align}
+\sum_{c}x_{czt} &\ge \theta_z\,d_{zt} && \forall (z,t)\in N,\ \theta_z>0 \quad(\text{A1: cobertura mínima}) \label{r:min}\\
+\sum_{t}w_t\,x_{czt} &\le M_{cz}\,u_{cz} && \forall (c,z)\in R^{L}\quad(\text{A2: envío mínimo}) \label{r:lotmax}\\
+\sum_{t}w_t\,x_{czt} &\ge L_{cz}\,u_{cz} && \forall (c,z)\in R^{L} \label{r:lotmin}\\
+\sum_{(c,z,t)\in A}\kappa_{cz}\,w_t\,x_{czt} &\le B && (\text{A3: presupuesto de transporte}) \label{r:pres}\\
+\sum_{(c,z,t)\in A}w_t\,x_{czt} &\le \Lambda && (\text{A4: límite global de carga}) \label{r:carga}
+\end{align}
+con $M_{cz}=\min\{K_{cz},\,D_c,\,\sum_{t}w_t\bar u_{czt}\}$ (constante «big-M» ajustada a los datos). Además: \textbf{A5} reserva mínima de inventario (ya incluida en \eqref{r:inv} mediante $b_{ct}=I_{ct}-\rho_{ct}$); \textbf{A6} exclusión de tipos por ruta ($t\in E_{cz}$ no genera variable); \textbf{A7} importancia por tipo $\alpha_t$ (en el objetivo). Para los tipos indivisibles el lado derecho de \eqref{r:min} se redondea hacia arriba.
+
+\textbf{Interpretación de cada expresión.}
+\begin{itemize}[leftmargin=1.3em]
+\item \eqref{r:inv}: un centro no puede enviar de un tipo más de lo que tiene disponible (descontada la reserva).
+\item \eqref{r:desp}: la carga total que sale de un centro no supera su capacidad de despacho.
+\item \eqref{r:ruta}: la carga que circula por una ruta no supera su capacidad de transporte.
+\item \eqref{r:dem}: lo atendido no puede superar lo demandado. Es una \emph{desigualdad}, no una igualdad: permite que $s_{zt}>0$, es decir, demanda parcialmente insatisfecha.
+\item \eqref{r:nonneg}--\eqref{r:int}: no negatividad e integralidad de ayudas indivisibles.
+\item \eqref{r:min}: toda zona con $\theta_z>0$ recibe al menos esa fracción de cada demanda (piso de atención).
+\item \eqref{r:lotmax}--\eqref{r:lotmin}: si $u_{cz}=0$ la ruta no transporta nada; si $u_{cz}=1$ transporta entre $L_{cz}$ y $M_{cz}$ de carga (evita despachos simbólicos de pocas unidades).
+\item \eqref{r:pres}--\eqref{r:carga}: límites globales de costo y de carga transportada.
+\end{itemize}
+
+\textbf{Correspondencia con las restricciones mínimas del enunciado (§5).}
+\begin{center}
+\small
+\begin{tabular}{@{}clll@{}}
+\toprule
+\textbf{N.º} & \textbf{Condición del enunciado} & \textbf{Dónde se modela} \\ \midrule
+1 & Inventario disponible & \eqref{r:inv} \\
+2 & Capacidad de despacho del centro & \eqref{r:desp} \\
+3 & Capacidad de transporte de la ruta & \eqref{r:ruta} \\
+4 & Ruta bloqueada no transporta & Sin variable en $A$ (equivale a $x=0$) \\
+5 & Atendido $\le$ demanda & \eqref{r:dem} \\
+6 & Demanda parcialmente no satisfecha & Desigualdad en \eqref{r:dem}; $s_{zt}=d_{zt}-y_{zt}$ \\
+7 & Mayor prioridad $\Rightarrow$ mayor relevancia & Peso $\pi_z$ en \eqref{eq:obj}; Prop.~\ref{prop:prio} \\
+8 & Sin envíos negativos & \eqref{r:nonneg} y cota inferior de las variables \\
+9 & Ayuda indivisible $\Rightarrow$ entera & \eqref{r:int} \\
+10 & Múltiples tipos simultáneos & Índice $t$ en todas las expresiones \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Explicación del modelo y tipo de programación}
+El modelo es un problema de \emph{distribución multiproducto con capacidades acopladas}: un flujo $x_{czt}$ por cada producto, sujeto a inventario por centro y producto, a capacidades que \emph{comparten} varios productos (despacho y ruta, expresadas en carga) y a un tope de demanda. Según los datos, el software genera:
+\begin{itemize}
+\item \textbf{PL} (programación lineal) si todos los tipos son divisibles y no hay envíos mínimos;
+\item \textbf{PLE} (entera pura) si todas las variables son enteras (p.~ej. la instancia reducida de §\ref{sec:bb});
+\item \textbf{PLEM} (entera mixta) cuando conviven variables continuas (agua, alimentos por kg) con enteras (kits) y/o binarias (envíos mínimos). Es el caso típico de los escenarios de prueba.
+\end{itemize}
+Con un único tipo de ayuda, sin capacidades acopladas entre tipos y con datos enteros, el problema es un transporte cuya matriz de restricciones es totalmente unimodular y la relajación lineal ya es entera. Con varios tipos que comparten capacidad de carga (\ref{r:desp}, \ref{r:ruta}) la matriz deja de ser unimodular y es necesario declarar explícitamente la integralidad: por eso la relajación puede dar valores fraccionarios (ver §\ref{sec:bb}). En el caso general, con enteras y binarias, el problema es NP-difícil (contiene el problema de la mochila múltiple y de asignación generalizada), lo que justifica el uso de un solver con Branch and Bound/Cut.
+
+\subsection{Justificación de las decisiones de modelamiento}\label{sec:justif}
+\begin{enumerate}[label=\textbf{D\arabic*.}]
+\item \textbf{Maximizar cobertura ponderada en lugar de exigir satisfacer toda la demanda.} Con escasez, exigir $y=d$ haría el modelo infactible. La desigualdad \eqref{r:dem} más un objetivo de cobertura produce siempre una decisión útil.
+\item \textbf{Cobertura relativa $y/d$.} Hace comparables unidades distintas y acota la contribución de cada necesidad (ver §3.4.1).
+\item \textbf{Peso lineal $\pi_z\alpha_t n_z$.} Es la forma más simple que mantiene el modelo lineal, tiene interpretación directa (personas ponderadas) y permite probar la Proposición~\ref{prop:prio}. Funciones no lineales (p.~ej. cóncavas, para equidad) romperían la linealidad.
+\item \textbf{Costo con $\lambda$ pequeño.} Respeta el mandato de privilegiar la cobertura y usa el costo sólo como desempate; sigue siendo ajustable.
+\item \textbf{Variables sólo sobre arcos factibles.} Reduce variables y restricciones y garantiza por construcción que no se usan rutas bloqueadas ni tipos excluidos.
+\item \textbf{Cotas $\bar u_{czt}$ y big-M ajustado.} Refuerzan la relajación lineal y aceleran la resolución sin cambiar el conjunto factible entero.
+\item \textbf{Capacidades en unidades de carga ($w_t$).} Permite que agua, kits y carpas compartan camiones y despacho de forma realista sin multiplicar restricciones.
+\item \textbf{A1 Cobertura mínima ($\theta_z$).} Ponderar no basta para garantizar que una zona crítica pequeña reciba algo; el piso es una salvaguardia humanitaria. Si los pisos son incompatibles con los recursos el modelo sería infactible: el software detecta esa situación, \emph{reoptimiza sin los pisos} y lo informa al usuario.
+\item \textbf{A2 Envío mínimo por ruta.} Evita planes con despachos simbólicos que en la práctica no justifican activar un vehículo; introduce binarias y convierte el problema en PLEM.
+\item \textbf{A3/A4 Límites globales.} Un presupuesto de transporte o un número limitado de vehículos (carga total) son restricciones habituales de la operación.
+\item \textbf{A5 Reserva de inventario.} Mantener un remanente de seguridad para réplicas o nuevas necesidades.
+\item \textbf{A6 Exclusiones.} Hay ayudas que no pueden viajar por ciertas rutas (p.~ej. carga voluminosa por vías rurales o cadena de frío).
+\item \textbf{A7 Importancia por tipo $\alpha_t$.} Permite priorizar, por ejemplo, medicamentos o ayudas de primera infancia sobre otros tipos, además de la prioridad por zona.
+\end{enumerate}
+
+% ================================================================== 4
+\section{Arquitectura del software}
+La aplicación está organizada en capas con responsabilidades separadas (requisito §15 del enunciado). Ninguna capa inferior conoce a las superiores.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  caja/.style={draw,rounded corners=3pt,minimum width=2.45cm,minimum height=1.05cm,align=center,font=\small\sffamily,fill=blue!8},
+  flecha/.style={-{Latex[length=2.4mm]},thick}]
+\node[caja,fill=green!10] (g) {Presentación\\ (GUI Tkinter)};
+\node[caja,right=0.55cm of g] (v) {Entrada y\\ validación};
+\node[caja,right=0.55cm of v] (m) {Construcción\\ del modelo};
+\node[caja,right=0.55cm of m] (s) {Ejecución\\ del solver};
+\node[caja,right=0.55cm of s] (i) {Interpretación\\ de resultados};
+\draw[flecha] (g) -- (v);\draw[flecha] (v) -- (m);\draw[flecha] (m) -- (s);\draw[flecha] (s) -- (i);
+\draw[flecha,dashed] (i.south) -- ++(0,-0.7) -| node[pos=0.25,below,font=\scriptsize\sffamily]{tablas, indicadores, gráficas} (g.south);
+\node[below=1.7cm of m,font=\scriptsize\sffamily,align=center] (n) {\code{validacion.py / carga.py}\quad\code{constructor\_modelo.py}\quad\code{solver.py}\quad\code{resultados.py}\ +\ \code{verificador.py}};
+\end{tikzpicture}
+\caption{Flujo de datos y capas del sistema. \code{servicio.py} orquesta el recorrido completo.}
+\end{figure}
+
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}l>{\ttfamily}lX@{}}
+\toprule
+\textbf{Capa (enunciado §15)} & \textbf{Módulo} & \textbf{Responsabilidad} \\ \midrule
+Entrada y validación & carga.py, validacion.py & Lee JSON/CSV, reporta errores de formato con archivo y fila; valida referencias, signos, enteros en ayudas indivisibles, rangos, duplicados; emite errores y avisos. \\
+Lógica de negocio & modelo\_datos.py, servicio.py & Entidades (centros, zonas, rutas, tipos, prioridades), renombrado/eliminación con propagación, orquestación del flujo y reintento sin pisos de cobertura. \\
+Construcción del modelo & constructor\_modelo.py & Genera variables, objetivo y restricciones con PuLP a partir del escenario; clasifica el modelo (PL/PLE/PLEM); exporta el modelo en formato \code{.lp}. \\
+Ejecución del solver & solver.py & Selecciona HiGHS o CBC, aplica tiempo límite y brecha, normaliza el estado (óptima, factible, infactible\ldots) y redondea las variables enteras. \\
+Interpretación & resultados.py, verificador.py & Calcula coberturas, envíos, costos, inventario remanente, rutas usadas, causas de la demanda no atendida; verifica la factibilidad con código independiente del modelo. \\
+Presentación & gui/*.py & Interfaz gráfica: edición, validación, ejecución en hilo aparte y consulta de resultados. \\
+Apoyo & generador.py, experimentos/ & Escenarios sintéticos reproducibles, benchmarks, Branch and Bound didáctico. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{Interfaz gráfica.} Siete pestañas cubren todo lo exigido: (1) escenario, niveles de prioridad y parámetros globales; (2) tipos de ayuda (divisible/indivisible, peso de carga, importancia); (3) centros, estado activo/inactivo, capacidad de despacho, inventarios y reservas; (4) zonas, población, prioridad, cobertura mínima y demandas; (5) rutas (costo, capacidad, envío mínimo, tipos excluidos, bloquear/habilitar); (6) validación, ejecución y visualización del modelo generado (\code{.lp}); (7) resultados. El menú permite cargar y guardar JSON o carpetas CSV, y cargar escenarios de ejemplo. La optimización se ejecuta en un hilo para no congelar la ventana.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.94\textwidth]{figuras/gui_rutas.png}
+\caption{Pestaña de rutas: las rutas bloqueadas se resaltan en rojo; pueden bloquearse o habilitarse varias a la vez.}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.94\textwidth]{figuras/gui_centros.png}
+\caption{Pestaña de centros: datos del centro e inventario/reserva por tipo de ayuda.}
+\end{figure}
+
+\textbf{Carga de datos.} Formatos soportados: JSON (un archivo) y carpeta de CSV (\code{tipos\_ayuda, prioridades, centros, inventarios, zonas, demandas, rutas, parametros}). El lector reporta mensajes como \emph{«rutas.csv, fila 16: «abc» no es un número válido»}, y la validación semántica produce mensajes del estilo \emph{«Zona «X»: la prioridad «Y» no está definida en la tabla de prioridades»}. Los esquemas se documentan en el \code{README.md}.
+
+\textbf{Verificación independiente.} \code{verificador.py} recalcula, sin usar PuLP ni el modelo construido, las restricciones del enunciado a partir de los datos y de los envíos resultantes. Se ejecuta tras cada optimización y se usa en las pruebas automáticas (25 pruebas \code{unittest}); en todos los experimentos reportados el número de violaciones fue 0.
+
+% ================================================================== 5
+\section{Tecnologías y solver seleccionado}
+\begin{itemize}
+\item \textbf{Lenguaje:} Python 3.12. \textbf{GUI:} Tkinter/ttk (biblioteca estándar, sin dependencias para la interfaz; las gráficas de barras se dibujan con \code{Canvas}).
+\item \textbf{Modelado:} PuLP~2.9.0 (versión fijada en \code{requirements.txt}). \textbf{Solvers:} HiGHS (\code{highspy}) y CBC (incluido con PuLP).
+\item \textbf{Análisis:} SciPy (relajaciones lineales del B\&B didáctico), matplotlib (figuras), \code{unittest} (pruebas). El informe se compone con \LaTeX.
+\end{itemize}
+\textbf{Solver por defecto: HiGHS.} Es un solver de código abierto de programación lineal y entera mixta (simplex dual, puntos interiores, Branch and Cut con preprocesamiento y heurísticas). Fue el más robusto en las pruebas: resolvió hasta optimalidad todas las instancias de referencia (§6) y todas las de escalabilidad salvo la mayor con binarias (14\,969 variables), donde alcanzó el límite de tiempo. CBC (COIN-OR) se ofrece como alternativa seleccionable en la interfaz; con la brecha relativa en 0 su prueba de optimalidad es sensible a los empates numéricos que introduce el término de costo (ver §\ref{sec:gap}), por lo que el valor por defecto de la brecha es $10^{-6}$. El equipo entiende que entrega al solver un modelo \emph{PLEM} (variables continuas, enteras y binarias) y que ``óptimo'' significa óptimo dentro de la brecha configurada.
+
+% ================================================================== 6
+\section{Instancias de prueba}
+\textbf{Generación.} \code{generador.py} crea escenarios reproducibles (semilla fija). Parámetros: tamaño, escasez (oferta $\approx 70\,\%$ de la demanda con ruido), densidad de rutas (85\,\%), probabilidad de bloqueo (8\,\%, al menos una ruta bloqueada), 5\,\% de rutas con un tipo excluido, reservas en el 30\,\% de los centros, pisos de cobertura del 10\,\% en zonas críticas y, opcionalmente, envíos mínimos en el 30\,\% de las rutas (binarias). Los costos de ruta se obtienen de distancias en un plano abstracto; las capacidades de despacho y de ruta se fijan como fracción de la carga del inventario o de la demanda de la zona, de modo que casi siempre son restrictivas. Los tipos de ayuda provienen de un catálogo (kit de mercado, agua, kit de aseo, kit de cocina, kit de descanso, kit de primera infancia, medicamentos, carpas, cobijas, alimento infantil).
+
+\textbf{Instancias de referencia (cumplen los tamaños mínimos del enunciado §13).}
+@@T_TAMANOS@@
+
+\textbf{Escenario conceptual (§18 del enunciado).} 3 centros, 5 zonas y 4 tipos de ayuda con inventarios, prioridades, costos y capacidades diferentes; la demanda supera la disponibilidad en todos los tipos; hay una ruta bloqueada (Centro Sur $\to$ Barrio El Retiro) y una ruta inexistente (Occidente $\to$ Albergue Central); una ruta excluye un tipo; una ruta tiene envío mínimo; un centro tiene reserva; dos zonas críticas tienen cobertura mínima. Es el escenario que carga la interfaz al abrirse.
+@@T_CONC_DATOS@@
+
+% ================================================================== 7
+\section{Resultados experimentales}
+\textbf{Hardware/entorno.} Ejecución en contenedor Linux con Python 3.12, PuLP 2.9.0 y HiGHS~1.x; tiempo límite de 45\,s por corrida en las instancias de referencia y de 30\,s en las de escalabilidad; brecha relativa $10^{-6}$. El tiempo de solución corresponde a la llamada al solver (no incluye validación ni construcción del modelo, que son del orden de milisegundos).
+
+\subsection{Resultados por instancia (solver HiGHS)}
+Se registra, para cada instancia, el número de variables y de restricciones del modelo generado, el tiempo de solución, el valor de la función objetivo, la cobertura global (unidades atendidas / demandadas), la demanda no satisfecha y observaciones.
+@@T_INSTANCIAS@@
+
+Todas las instancias de referencia terminaron con estado \emph{óptimo} con ambos solvers y con \emph{cero} violaciones en el verificador independiente. HiGHS y CBC obtienen el mismo valor objetivo (las diferencias en decimales lejanos provienen de la tolerancia de brecha $10^{-6}$). Todas son modelos PLEM porque mezclan agua (continua) con kits (enteros).
+
+\subsection{Resultado detallado del escenario conceptual}
+La Figura~\ref{fig:res} muestra la salida de la aplicación y las tablas siguientes reproducen la solución.
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.94\textwidth]{figuras/gui_res_zona.png}
+\caption{Pestaña de resultados: indicadores globales, cobertura por zona (tabla y gráfica).}\label{fig:res}
+\end{figure}
+@@T_CONC_RESULTADOS@@
+
+\textbf{Interpretación.} El plan atiende por completo al Albergue Central (zona crítica) y casi por completo a Vereda La Esperanza (prioridad alta); Barrio El Retiro (crítica, 1\,200 personas) recibe el 80\,\% de lo que pide y Comuna Norte (prioridad media, la más poblada) el 39\,\%, mientras que la zona de prioridad baja, Corregimiento Rivera, no recibe nada: es la decisión que implica la escasez cuando el beneficio marginal por unidad es menor ($\pi=1$ y sólo 600 personas). Los pisos de cobertura de las zonas críticas (30\,\% y 50\,\%) se cumplen. La aplicación explica además la causa de cada necesidad no cubierta (inventario agotado o capacidad saturada) en la pestaña \emph{Interpretación}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.94\textwidth]{figuras/gui_optimizar_log.png}
+\caption{Pestaña «Optimizar»: validación, avisos y mensajes de progreso del flujo Datos\,$\to$\,Modelo\,$\to$\,Solver\,$\to$\,Solución.}
+\end{figure}
+
+% ================================================================== 8
+\section{Análisis del comportamiento computacional}
+\subsection{Escalabilidad}
+El número de variables crece aproximadamente como $|C|\cdot|Z|\cdot|T|$ multiplicado por la densidad de rutas y por la fracción de necesidades no nulas, y el número de restricciones como $|C||T|+|C|+|R|+|Z||T|$ (más las de cobertura mínima y envío mínimo). La instancia más pequeña tiene 12 variables y la mayor (20 centros, 100 zonas, 10 tipos) @@VAR_MAX@@ variables.
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figuras/escalabilidad.png}
+\caption{Tiempo de solución vs.\ número de variables (escalas logarítmicas) para HiGHS y CBC, con y sin envíos mínimos (binarias), y restricciones generadas por instancia.}
+\end{figure}
+@@T_ESCALA@@
+\textbf{Observaciones.}
+\begin{itemize}
+\item Hasta $\approx 1\,000$ variables ambos solvers resuelven en aproximadamente un segundo o menos; entre $2\,300$ y $7\,600$ variables tardan de 3 a 17\,s; con $14\,153$ variables (sin binarias) HiGHS resuelve en 16\,s y CBC no certifica optimalidad en 30\,s.
+\item El tiempo no es monótono en el tamaño: depende de cuán «apretadas» están las capacidades y de cuántas variables enteras terminan en cotas distintas de cero; por eso se reportan también escenarios con semillas distintas.
+\item Los \textbf{envíos mínimos (binarias)} añaden ramificación sobre las $u_{cz}$ y debilitan la relajación (big-M). En HiGHS el tiempo aumentó entre $1{,}2\times$ y $4\times$ en las instancias medianas y grandes (p.~ej. $8{,}6\to16{,}7$\,s en $12\times50\times9$) y la instancia mayor con 527 binarias ya no se certificó en 30\,s. El efecto no es uniforme: en CBC, $10\times40\times8$ resultó incluso más rápida con binarias ($5{,}3\to1{,}0$\,s), lo que indica que el tiempo depende de heurísticas y cortes internos, no sólo del tamaño.
+\item Cuando una corrida termina por límite de tiempo (estado «Factible») la solución sigue siendo factible y casi igual de buena: en $12\times50\times9$ con binarias CBC obtuvo $953\,342{,}6$ frente a $953\,349{,}5$ de HiGHS (diferencia relativa $<10^{-5}$). En la mayor instancia con binarias ocurrió lo contrario: CBC ($2\,080\,328$) superó a HiGHS ($2\,079\,910$) dentro del mismo límite, por lo que ningún solver domina siempre.
+\item El problema es \emph{más difícil por tamaño que por integralidad}: la relajación lineal de la instancia muy grande se resuelve en 0,13\,s frente a 7,7\,s del modelo entero mixto (ver §\ref{sec:relaj}).
+\end{itemize}
+
+\subsection{Sensibilidad a la brecha relativa (CBC, instancia grande)}\label{sec:gap}
+@@T_GAP@@
+Con brecha 0 CBC encuentra el óptimo pero no consigue demostrarlo dentro del límite: el término de costo con $\lambda$ pequeño introduce muchas soluciones casi empatadas y la cota no cierra exactamente. Con $10^{-6}$ se demuestra optimalidad casi de inmediato sin pérdida de calidad práctica (menos de una unidad de la función objetivo); con $10^{-2}$ se acepta una solución hasta 1\,\% peor. Este resultado motivó el valor por defecto de $10^{-6}$.
+
+\subsection{Calidad de la relajación lineal}\label{sec:relaj}
+La tabla compara el óptimo entero/mixto con el de la relajación lineal (se eliminan integralidad y binarias). La brecha es el porcentaje en que la relajación sobreestima el óptimo.
+@@T_RELAJ@@
+Las brechas son prácticamente nulas (máximo $0{,}0003\,\%$): las cotas ajustadas $\bar u_{czt}$ y el big-M ajustado hacen la relajación casi tan buena como el entero, lo que explica por qué el Branch and Bound de los solvers cierra rápido. En la instancia reducida de §\ref{sec:bb} la brecha de valor es nula ($Z_{LP}=Z^*=170$) aunque la relajación devuelve una solución fraccionaria: el Branch and Bound debe ramificar para \emph{demostrar} que existe una solución entera con ese valor.
+
+% ================================================================== 9
+\section{Análisis reducido de Branch and Bound}\label{sec:bb}
+Se selecciona la instancia mínima \code{escenario\_reducido()} del código (también cargable desde el menú de pruebas): 1 centro (C1), 2 zonas, 2 tipos de ayuda indivisibles. Los costos de transporte son 0 y $\lambda=0$, de modo que el objetivo es únicamente la cobertura ponderada y sus coeficientes son enteros.
+
+\textbf{Datos.} Kit A: $w_A=3$; Kit B: $w_B=2$; $\alpha=1$. C1: inventario $(A,B)=(4,5)$ y $D=11$. Z1: $n=40$, prioridad Alta ($\pi=3$), demanda $(2,3)$. Z2: $n=30$, prioridad Media ($\pi=2$), demanda $(3,4)$. Rutas: $K_{C1Z1}=7$, $K_{C1Z2}=6$.
+
+\textbf{Valores unitarios.} $v_{zt}=\pi_z\alpha_t n_z/d_{zt}$: $v_{Z1,A}=3\cdot 40/2=60$; $v_{Z1,B}=3\cdot40/3=40$; $v_{Z2,A}=2\cdot30/3=20$; $v_{Z2,B}=2\cdot30/4=15$.
+
+\subsection{Formulación del problema entero}
+Con $x_1=x_{C1,Z1,A}$, $x_2=x_{C1,Z1,B}$, $x_3=x_{C1,Z2,A}$, $x_4=x_{C1,Z2,B}$ (en el archivo de resultados JSON se numeran desde 0):
+\begin{align*}
+\max\; Z=\;& 60x_1+40x_2+20x_3+15x_4\\
+\text{s.a.}\quad
+& x_1+x_3\le 4 &&\text{(inventario Kit A)}\\
+& x_2+x_4\le 5 &&\text{(inventario Kit B)}\\
+& 3x_1+2x_2+3x_3+2x_4\le 11 &&\text{(despacho de C1)}\\
+& 3x_1+2x_2\le 7 &&\text{(ruta C1$\to$Z1)}\\
+& 3x_3+2x_4\le 6 &&\text{(ruta C1$\to$Z2)}\\
+& x_1\le 2,\ x_2\le 3,\ x_3\le 3,\ x_4\le 4 &&\text{(demanda)}\\
+& x_1,x_2,x_3,x_4\in\Z_{\ge 0}
+\end{align*}
+(El constructor además fija cotas superiores $\bar u=(2,3,2,3)$ que son consecuencia de las restricciones anteriores y no modifican la relajación.)
+
+\subsection{Relajación lineal y su solución}
+Se reemplaza $x_i\in\Z_{\ge0}$ por $x_i\ge 0$. Razonamiento: las razones valor/carga son $60/3=20$ ($x_1$), $40/2=20$ ($x_2$), $20/3\approx 6{,}67$ ($x_3$) y $15/2=7{,}5$ ($x_4$). La ruta C1$\to$Z1 limita la carga a Z1 en 7 (valor máximo $7\cdot 20=140$); quedan $11-7=4$ de despacho para $x_4$ (mejor razón restante), que consume 2 unidades de $x_4$ (valor 30). Total: $\mathbf{Z_{LP}=170}$. Como $x_1$ y $x_2$ tienen la misma razón valor/carga, hay óptimos alternativos en Z1; el solver devuelve
+\[
+x^{LP}=(2,\;0{,}5,\;0,\;2),\qquad Z_{LP}=60\cdot2+40\cdot0{,}5+15\cdot2=170 .
+\]
+Esta es una \textbf{cota superior} del óptimo entero (problema de maximización).
+
+\subsection{Variables fraccionarias y selección de la variable de ramificación}
+Sólo $x_2=0{,}5$ es fraccionaria, por lo que es la variable de ramificación. Regla general usada: \emph{variable más fraccionaria}; recorrido \emph{en profundidad}, visitando primero la rama $x\le\lfloor v\rfloor$. Se generan los subproblemas $x_2\le 0$ y $x_2\ge 1$.
+
+\subsection{Árbol de Branch and Bound}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{figuras/arbol_bb.png}
+\caption{Árbol completo (9 nodos, profundidad 3). Verde: solución entera (incumbente); naranja: poda por cota; rojo: poda por infactibilidad; azul: nodo ramificado. Los números indican el orden de visita.}
+\end{figure}
+@@T_BB_NODOS@@
+
+\textbf{Verificación manual de cada relajación} (con el despacho $3x_1+2x_2+3x_3+2x_4\le 11$ y las rutas):
+\begin{itemize}[leftmargin=1.3em]
+\item \textbf{Nodo 2} ($x_2\le0$): $x_1=2$ (carga 6, valor 120); restan 5 de despacho para $x_4$: $x_4=2{,}5$ (37,5). $Z=157{,}5$; $x_4$ fraccionaria.
+\item \textbf{Nodo 3} ($x_2\le0,\,x_4\le2$): $x_1=2$ (6), $x_4=2$ (4); resta 1 de despacho: $x_3=1/3$ (valor 6,67). $Z=156{,}67$; fraccionaria $x_3$.
+\item \textbf{Nodo 4} ($x_3\le0$): $x=(2,0,0,2)$, $Z=150$, \textbf{entera}: primer incumbente $Z^*=150$ (cota inferior).
+\item \textbf{Nodo 5} ($x_3\ge1$): $x_3=1$ (3), $x_1=2$ (6), $x_4=1$ (2): $Z=120+20+15=155$, \textbf{entera}; mejora el incumbente a $155$.
+\item \textbf{Nodo 6} ($x_2\le0,\,x_4\ge3$): $x_4=3$ (6) y restan 5: $x_1=5/3$; $Z=100+45=145\le155$: \textbf{poda por cota} (ninguna solución entera de este subárbol puede superar 145).
+\item \textbf{Nodo 7} ($x_2\ge1$): $x_2=1$, $x_4=2$, $3x_1\le 5\Rightarrow x_1=5/3$: $Z=100+40+30=170>155$: se ramifica en $x_1$.
+\item \textbf{Nodo 8} ($x_1\le1$): $x_1=1$, $x_2=2$ ($3+4=7$), $x_4=2$: $Z=60+80+30=170$, \textbf{entera}: nuevo incumbente $Z^*=170$.
+\item \textbf{Nodo 9} ($x_1\ge2,\,x_2\ge1$): la ruta exige $3\cdot2+2\cdot1=8>7$: \textbf{infactible}.
+\end{itemize}
+
+\subsection{Cotas y podas}
+\begin{itemize}
+\item \textbf{Cota superior global:} $Z_{LP}=170$ (nodo raíz). \textbf{Cota inferior (incumbente):} $150\to155\to170$.
+\item \textbf{Podas por integralidad:} nodos 4, 5 y 8 (la relajación ya es entera; actualizan el incumbente).
+\item \textbf{Poda por cota:} nodo 6 ($145\le155$).
+\item \textbf{Poda por infactibilidad:} nodo 9.
+\item Al encontrar el incumbente 170 = cota superior de la raíz, la brecha es $0$ y la optimalidad queda demostrada: ningún nodo pendiente puede mejorar.
+\end{itemize}
+
+\subsection{Comparación con la solución del software}
+Ejecutando la misma instancia desde el programa (HiGHS) se obtiene $Z=170$ con envíos \emph{C1$\to$Z1: 1 Kit A y 2 Kit B; C1$\to$Z2: 2 Kit B}, es decir $x=(1,2,0,2)$, idéntico al incumbente del nodo 8. Con ello Z1 recibe 1 de los 2 Kit A y 2 de los 3 Kit B demandados, y Z2 recibe 2 de los 4 Kit B (Z1, de prioridad Alta, es atendida primero). La prueba automática \code{test\_bb\_didactico\_coincide\_con\_software} comprueba que el B\&B implementado aquí (9 nodos) y el solver coinciden en $Z=170$.
+
+\textbf{Lectura de la decisión.} La relajación sugería enviar medio kit B a Z1, imposible con ayudas indivisibles. El árbol muestra el costo de la integralidad en este caso: ninguno ($Z_{LP}=Z^*=170$), porque existe un óptimo alternativo entero de la relajación; pero el solver debe \emph{demostrarlo} explorando ramas.
+
+% ================================================================== 10
+\section{Conclusiones}
+\begin{itemize}
+\item Se construyó un software completo y genérico que transforma datos de una emergencia en una distribución justificable matemáticamente: el modelo se genera \emph{automáticamente} a partir de los datos y el usuario nunca escribe ecuaciones.
+\item El modelo PLEM propuesto maximiza la cobertura ponderada (prioridad $\times$ importancia $\times$ población) admitiendo demanda no satisfecha; la Proposición~\ref{prop:prio} formaliza que una mayor prioridad implica atención preferente. Se incorporaron siete restricciones adicionales justificadas, de las cuales la cobertura mínima y el envío mínimo cambian la estructura del problema (piso humanitario y binarias).
+\item La verificación independiente y las 25 pruebas automáticas respaldan la coherencia entre las reglas del negocio y el modelo; el sistema resolvió sin modificar código todas las instancias, incluidas escenarios cargados desde JSON y CSV.
+\item Computacionalmente, HiGHS fue más robusto que CBC para certificar optimalidad; las binarias de envío mínimo son el principal factor de dificultad; ajustar la brecha a $10^{-6}$ resuelve los problemas de certificación sin pérdida práctica de calidad.
+\item El análisis de Branch and Bound mostró en una instancia de 4 variables cómo se obtienen cotas, incumbentes y podas, y coincidió con el solver.
+\item \textbf{Limitaciones y trabajo futuro:} el modelo es estático y determinístico; extensiones naturales son horizonte temporal con reposición, transbordo entre centros, tiempos de entrega (entrega tardía penalizada), incertidumbre de demanda (optimización robusta/estocástica) y criterios de equidad (p.~ej. maximizar la cobertura mínima).
+\end{itemize}
+
+\appendix
+\section{Manual de uso rápido}
+\begin{enumerate}
+\item Instalar dependencias: \code{pip install -r requirements.txt}; ejecutar \code{python main.py}.
+\item \textbf{Archivo $\rightarrow$ Cargar ejemplo} para abrir un escenario (conceptual, pequeña, mediana, grande), o \textbf{Abrir JSON/CSV}.
+\item Editar en las pestañas 1--5 (todas las tablas se pueden modificar y se propagan a las demás).
+\item Pestaña 6: \textbf{Validar datos} y luego \textbf{Optimizar distribución}; \textbf{Ver modelo matemático (.lp)} muestra el modelo generado.
+\item Pestaña 7: indicadores, cobertura por zona y tipo, plan de envíos, centros/inventario restante, rutas, interpretación; \textbf{Exportar resultados (CSV)}.
+\item Línea de comandos: \code{python cli.py instancias/grande.json --solver HiGHS --csv salida/}.
+\end{enumerate}
+
+\section{Estructura del repositorio}
+\begin{verbatim}
+proyecto_ayudas/
+  main.py  cli.py  requirements.txt  README.md
+  ayudas/      modelo_datos  carga  validacion  constructor_modelo
+               solver  resultados  verificador  servicio  generador
+  gui/         app  pestanas_datos  pestanas_ejecucion  utilidades
+  instancias/  *.json y conceptual_3x5x4_csv/
+  experimentos/ benchmark  relajacion  branch_and_bound  figura_arbol
+                resultados/*.csv, *.json
+  tests/       test_sistema.py (25 pruebas)
+  informe/     plantilla.tex  generar_informe.py  informe_tecnico.pdf
+\end{verbatim}
+
+\end{document}

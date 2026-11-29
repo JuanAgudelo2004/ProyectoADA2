@@ -1,0 +1,6 @@
+nombre,poblacion,prioridad,cobertura_minima
+Barrio El Retiro,1200,Crítica,0.3
+Vereda La Esperanza,800,Alta,0
+Comuna Norte,1500,Media,0
+Albergue Central,500,Crítica,0.5
+Corregimiento Rivera,600,Baja,0

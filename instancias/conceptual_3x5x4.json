@@ -1,0 +1,278 @@
+{
+  "nombre": "Escenario conceptual 3x5x4",
+  "descripcion": "Escenario de referencia: 3 centros, 5 zonas, 4 tipos de ayuda, escasez, una ruta bloqueada, capacidades y costos heterogéneos.",
+  "tipos_ayuda": [
+    {
+      "nombre": "Kit de mercado",
+      "unidad": "kit",
+      "divisible": false,
+      "peso_carga": 1.0,
+      "importancia": 1.0
+    },
+    {
+      "nombre": "Agua",
+      "unidad": "litro",
+      "divisible": true,
+      "peso_carga": 0.05,
+      "importancia": 1.2
+    },
+    {
+      "nombre": "Kit de aseo",
+      "unidad": "kit",
+      "divisible": false,
+      "peso_carga": 0.5,
+      "importancia": 1.0
+    },
+    {
+      "nombre": "Kit primera infancia",
+      "unidad": "kit",
+      "divisible": false,
+      "peso_carga": 0.5,
+      "importancia": 1.5
+    }
+  ],
+  "prioridades": {
+    "Crítica": 4.0,
+    "Alta": 3.0,
+    "Media": 2.0,
+    "Baja": 1.0
+  },
+  "centros": [
+    {
+      "nombre": "Centro Norte",
+      "activo": true,
+      "despacho_max": 380,
+      "inventario": {
+        "Kit de mercado": 120,
+        "Agua": 4000,
+        "Kit de aseo": 150,
+        "Kit primera infancia": 30
+      },
+      "reserva": {
+        "Kit primera infancia": 5
+      }
+    },
+    {
+      "nombre": "Centro Sur",
+      "activo": true,
+      "despacho_max": 260,
+      "inventario": {
+        "Kit de mercado": 80,
+        "Agua": 3000,
+        "Kit de aseo": 60,
+        "Kit primera infancia": 40
+      },
+      "reserva": {}
+    },
+    {
+      "nombre": "Centro Occidente",
+      "activo": true,
+      "despacho_max": 220,
+      "inventario": {
+        "Kit de mercado": 60,
+        "Agua": 2500,
+        "Kit de aseo": 90
+      },
+      "reserva": {}
+    }
+  ],
+  "zonas": [
+    {
+      "nombre": "Barrio El Retiro",
+      "poblacion": 1200,
+      "prioridad": "Crítica",
+      "cobertura_minima": 0.3,
+      "demanda": {
+        "Kit de mercado": 90,
+        "Agua": 3600,
+        "Kit de aseo": 110,
+        "Kit primera infancia": 30
+      }
+    },
+    {
+      "nombre": "Vereda La Esperanza",
+      "poblacion": 800,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 70,
+        "Agua": 2400,
+        "Kit de aseo": 60,
+        "Kit primera infancia": 20
+      }
+    },
+    {
+      "nombre": "Comuna Norte",
+      "poblacion": 1500,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 110,
+        "Agua": 4200,
+        "Kit de aseo": 130,
+        "Kit primera infancia": 25
+      }
+    },
+    {
+      "nombre": "Albergue Central",
+      "poblacion": 500,
+      "prioridad": "Crítica",
+      "cobertura_minima": 0.5,
+      "demanda": {
+        "Kit de mercado": 40,
+        "Agua": 1500,
+        "Kit de aseo": 50,
+        "Kit primera infancia": 15
+      }
+    },
+    {
+      "nombre": "Corregimiento Rivera",
+      "poblacion": 600,
+      "prioridad": "Baja",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 45,
+        "Agua": 1800,
+        "Kit de aseo": 40,
+        "Kit primera infancia": 10
+      }
+    }
+  ],
+  "rutas": [
+    {
+      "origen": "Centro Norte",
+      "destino": "Barrio El Retiro",
+      "disponible": true,
+      "costo": 2.0,
+      "capacidad": 200,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro Norte",
+      "destino": "Vereda La Esperanza",
+      "disponible": true,
+      "costo": 4.5,
+      "capacidad": 120,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro Norte",
+      "destino": "Comuna Norte",
+      "disponible": true,
+      "costo": 3.0,
+      "capacidad": 220,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro Norte",
+      "destino": "Albergue Central",
+      "disponible": true,
+      "costo": 5.0,
+      "capacidad": 100,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro Norte",
+      "destino": "Corregimiento Rivera",
+      "disponible": true,
+      "costo": 7.5,
+      "capacidad": 90,
+      "envio_minimo": 10,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro Sur",
+      "destino": "Barrio El Retiro",
+      "disponible": false,
+      "costo": 3.0,
+      "capacidad": 150,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro Sur",
+      "destino": "Vereda La Esperanza",
+      "disponible": true,
+      "costo": 2.5,
+      "capacidad": 130,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro Sur",
+      "destino": "Comuna Norte",
+      "disponible": true,
+      "costo": 6.0,
+      "capacidad": 100,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro Sur",
+      "destino": "Albergue Central",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 120,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro Sur",
+      "destino": "Corregimiento Rivera",
+      "disponible": true,
+      "costo": 4.0,
+      "capacidad": 140,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro Occidente",
+      "destino": "Barrio El Retiro",
+      "disponible": true,
+      "costo": 5.5,
+      "capacidad": 100,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro Occidente",
+      "destino": "Vereda La Esperanza",
+      "disponible": true,
+      "costo": 6.5,
+      "capacidad": 80,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit primera infancia"
+      ]
+    },
+    {
+      "origen": "Centro Occidente",
+      "destino": "Comuna Norte",
+      "disponible": true,
+      "costo": 2.0,
+      "capacidad": 150,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro Occidente",
+      "destino": "Corregimiento Rivera",
+      "disponible": true,
+      "costo": 3.0,
+      "capacidad": 100,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    }
+  ],
+  "parametros": {
+    "presupuesto_transporte": null,
+    "carga_total_max": null,
+    "peso_costo": null,
+    "tiempo_limite": 60.0,
+    "gap_relativo": 1e-06
+  }
+}

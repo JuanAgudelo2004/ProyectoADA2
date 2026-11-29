@@ -1,0 +1,7 @@
+clave,valor
+nombre,Escenario conceptual 3x5x4
+presupuesto_transporte,
+carga_total_max,
+peso_costo,
+tiempo_limite,60
+gap_relativo,1e-06

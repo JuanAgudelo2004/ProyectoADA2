@@ -1,0 +1,5 @@
+nombre,unidad,divisible,peso_carga,importancia
+Kit de mercado,kit,no,1,1
+Agua,litro,si,0.05,1.2
+Kit de aseo,kit,no,0.5,1
+Kit primera infancia,kit,no,0.5,1.5

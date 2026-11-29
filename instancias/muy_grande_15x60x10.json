@@ -1,0 +1,8378 @@
+{
+  "nombre": "Instancia muy grande 15x60x10",
+  "descripcion": "Escenario generado automáticamente. Escasez=0.7, densidad=0.85.",
+  "tipos_ayuda": [
+    {
+      "nombre": "Kit de mercado",
+      "unidad": "kit",
+      "divisible": false,
+      "peso_carga": 1.0,
+      "importancia": 1.0
+    },
+    {
+      "nombre": "Agua",
+      "unidad": "litro",
+      "divisible": true,
+      "peso_carga": 0.05,
+      "importancia": 1.2
+    },
+    {
+      "nombre": "Kit de aseo",
+      "unidad": "kit",
+      "divisible": false,
+      "peso_carga": 0.5,
+      "importancia": 1.0
+    },
+    {
+      "nombre": "Kit de cocina",
+      "unidad": "kit",
+      "divisible": false,
+      "peso_carga": 0.8,
+      "importancia": 1.0
+    },
+    {
+      "nombre": "Kit de descanso",
+      "unidad": "kit",
+      "divisible": false,
+      "peso_carga": 1.2,
+      "importancia": 1.0
+    },
+    {
+      "nombre": "Kit primera infancia",
+      "unidad": "kit",
+      "divisible": false,
+      "peso_carga": 0.5,
+      "importancia": 1.5
+    },
+    {
+      "nombre": "Medicamentos básicos",
+      "unidad": "caja",
+      "divisible": false,
+      "peso_carga": 0.2,
+      "importancia": 1.5
+    },
+    {
+      "nombre": "Carpas",
+      "unidad": "unidad",
+      "divisible": false,
+      "peso_carga": 2.0,
+      "importancia": 1.0
+    },
+    {
+      "nombre": "Cobijas",
+      "unidad": "unidad",
+      "divisible": false,
+      "peso_carga": 0.3,
+      "importancia": 1.0
+    },
+    {
+      "nombre": "Alimento infantil",
+      "unidad": "kg",
+      "divisible": true,
+      "peso_carga": 1.0,
+      "importancia": 1.3
+    }
+  ],
+  "prioridades": {
+    "Crítica": 4.0,
+    "Alta": 3.0,
+    "Media": 2.0,
+    "Baja": 1.0
+  },
+  "centros": [
+    {
+      "nombre": "Centro A",
+      "activo": true,
+      "despacho_max": 3092,
+      "inventario": {
+        "Kit de mercado": 795,
+        "Agua": 20210.0,
+        "Kit de aseo": 901,
+        "Kit de cocina": 557,
+        "Kit de descanso": 339,
+        "Kit primera infancia": 218,
+        "Medicamentos básicos": 316,
+        "Carpas": 100,
+        "Cobijas": 1347,
+        "Alimento infantil": 110.0
+      },
+      "reserva": {}
+    },
+    {
+      "nombre": "Centro B",
+      "activo": true,
+      "despacho_max": 3848,
+      "inventario": {
+        "Kit de mercado": 536,
+        "Agua": 17480.0,
+        "Kit de aseo": 874,
+        "Kit de cocina": 598,
+        "Kit de descanso": 850,
+        "Kit primera infancia": 189,
+        "Medicamentos básicos": 215,
+        "Carpas": 82,
+        "Cobijas": 1859,
+        "Alimento infantil": 220.0
+      },
+      "reserva": {}
+    },
+    {
+      "nombre": "Centro C",
+      "activo": true,
+      "despacho_max": 2090,
+      "inventario": {
+        "Kit de mercado": 631,
+        "Agua": 7190.0,
+        "Kit de aseo": 934,
+        "Kit de cocina": 507,
+        "Kit de descanso": 685,
+        "Kit primera infancia": 94,
+        "Medicamentos básicos": 198,
+        "Carpas": 109,
+        "Cobijas": 676,
+        "Alimento infantil": 220.0
+      },
+      "reserva": {
+        "Kit de cocina": 25
+      }
+    },
+    {
+      "nombre": "Centro D",
+      "activo": true,
+      "despacho_max": 2382,
+      "inventario": {
+        "Kit de mercado": 325,
+        "Agua": 6870.0,
+        "Kit de aseo": 416,
+        "Kit de cocina": 293,
+        "Kit de descanso": 585,
+        "Kit primera infancia": 208,
+        "Medicamentos básicos": 151,
+        "Carpas": 194,
+        "Cobijas": 1802,
+        "Alimento infantil": 320.0
+      },
+      "reserva": {}
+    },
+    {
+      "nombre": "Centro E",
+      "activo": true,
+      "despacho_max": 3685,
+      "inventario": {
+        "Kit de mercado": 515,
+        "Agua": 11400.0,
+        "Kit de aseo": 928,
+        "Kit de cocina": 551,
+        "Kit de descanso": 686,
+        "Kit primera infancia": 213,
+        "Medicamentos básicos": 192,
+        "Carpas": 140,
+        "Cobijas": 1283,
+        "Alimento infantil": 260.0
+      },
+      "reserva": {
+        "Medicamentos básicos": 9
+      }
+    },
+    {
+      "nombre": "Centro F",
+      "activo": true,
+      "despacho_max": 2960,
+      "inventario": {
+        "Kit de mercado": 847,
+        "Agua": 12700.0,
+        "Kit de aseo": 521,
+        "Kit de cocina": 619,
+        "Kit de descanso": 837,
+        "Kit primera infancia": 142,
+        "Medicamentos básicos": 416,
+        "Carpas": 154,
+        "Cobijas": 1907,
+        "Alimento infantil": 140.0
+      },
+      "reserva": {
+        "Kit de mercado": 42
+      }
+    },
+    {
+      "nombre": "Centro G",
+      "activo": true,
+      "despacho_max": 3459,
+      "inventario": {
+        "Kit de mercado": 649,
+        "Agua": 18840.0,
+        "Kit de aseo": 762,
+        "Kit de cocina": 209,
+        "Kit de descanso": 385,
+        "Kit primera infancia": 99,
+        "Medicamentos básicos": 187,
+        "Carpas": 75,
+        "Cobijas": 1769,
+        "Alimento infantil": 290.0
+      },
+      "reserva": {}
+    },
+    {
+      "nombre": "Centro H",
+      "activo": true,
+      "despacho_max": 2515,
+      "inventario": {
+        "Kit de mercado": 453,
+        "Agua": 7260.0,
+        "Kit de aseo": 710,
+        "Kit de cocina": 446,
+        "Kit de descanso": 482,
+        "Kit primera infancia": 139,
+        "Medicamentos básicos": 429,
+        "Carpas": 185,
+        "Cobijas": 1228,
+        "Alimento infantil": 230.0
+      },
+      "reserva": {}
+    },
+    {
+      "nombre": "Centro I",
+      "activo": true,
+      "despacho_max": 3727,
+      "inventario": {
+        "Kit de mercado": 954,
+        "Agua": 17690.0,
+        "Kit de aseo": 412,
+        "Kit de cocina": 267,
+        "Kit de descanso": 412,
+        "Kit primera infancia": 175,
+        "Medicamentos básicos": 428,
+        "Carpas": 139,
+        "Cobijas": 1531,
+        "Alimento infantil": 340.0
+      },
+      "reserva": {}
+    },
+    {
+      "nombre": "Centro J",
+      "activo": true,
+      "despacho_max": 3322,
+      "inventario": {
+        "Kit de mercado": 638,
+        "Agua": 13430.0,
+        "Kit de aseo": 1040,
+        "Kit de cocina": 391,
+        "Kit de descanso": 447,
+        "Kit primera infancia": 193,
+        "Medicamentos básicos": 322,
+        "Carpas": 118,
+        "Cobijas": 894,
+        "Alimento infantil": 170.0
+      },
+      "reserva": {}
+    },
+    {
+      "nombre": "Centro K",
+      "activo": true,
+      "despacho_max": 3093,
+      "inventario": {
+        "Kit de mercado": 667,
+        "Agua": 9780.0,
+        "Kit de aseo": 977,
+        "Kit de cocina": 236,
+        "Kit de descanso": 794,
+        "Kit primera infancia": 80,
+        "Medicamentos básicos": 351,
+        "Carpas": 82,
+        "Cobijas": 865,
+        "Alimento infantil": 140.0
+      },
+      "reserva": {}
+    },
+    {
+      "nombre": "Centro L",
+      "activo": true,
+      "despacho_max": 2847,
+      "inventario": {
+        "Kit de mercado": 448,
+        "Agua": 8270.0,
+        "Kit de aseo": 845,
+        "Kit de cocina": 471,
+        "Kit de descanso": 588,
+        "Kit primera infancia": 211,
+        "Medicamentos básicos": 215,
+        "Carpas": 63,
+        "Cobijas": 1744,
+        "Alimento infantil": 160.0
+      },
+      "reserva": {}
+    },
+    {
+      "nombre": "Centro M",
+      "activo": true,
+      "despacho_max": 2768,
+      "inventario": {
+        "Kit de mercado": 632,
+        "Agua": 13520.0,
+        "Kit de aseo": 711,
+        "Kit de cocina": 493,
+        "Kit de descanso": 379,
+        "Kit primera infancia": 94,
+        "Medicamentos básicos": 416,
+        "Carpas": 121,
+        "Cobijas": 1319,
+        "Alimento infantil": 150.0
+      },
+      "reserva": {}
+    },
+    {
+      "nombre": "Centro N",
+      "activo": true,
+      "despacho_max": 2986,
+      "inventario": {
+        "Kit de mercado": 1055,
+        "Agua": 8820.0,
+        "Kit de aseo": 422,
+        "Kit de cocina": 478,
+        "Kit de descanso": 550,
+        "Kit primera infancia": 133,
+        "Medicamentos básicos": 400,
+        "Carpas": 106,
+        "Cobijas": 1151,
+        "Alimento infantil": 240.0
+      },
+      "reserva": {
+        "Kit primera infancia": 6
+      }
+    },
+    {
+      "nombre": "Centro O",
+      "activo": true,
+      "despacho_max": 2784,
+      "inventario": {
+        "Kit de mercado": 618,
+        "Agua": 7260.0,
+        "Kit de aseo": 433,
+        "Kit de cocina": 364,
+        "Kit de descanso": 539,
+        "Kit primera infancia": 104,
+        "Medicamentos básicos": 328,
+        "Carpas": 168,
+        "Cobijas": 1900,
+        "Alimento infantil": 210.0
+      },
+      "reserva": {}
+    }
+  ],
+  "zonas": [
+    {
+      "nombre": "Zona 01",
+      "poblacion": 600,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 121,
+        "Agua": 2580.0,
+        "Kit de aseo": 106,
+        "Kit de cocina": 121,
+        "Kit de descanso": 167,
+        "Kit primera infancia": 34,
+        "Medicamentos básicos": 54,
+        "Cobijas": 321,
+        "Alimento infantil": 44.5
+      }
+    },
+    {
+      "nombre": "Zona 02",
+      "poblacion": 260,
+      "prioridad": "Baja",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 70,
+        "Agua": 1120.0,
+        "Kit de aseo": 64,
+        "Kit de cocina": 42,
+        "Kit de descanso": 55,
+        "Medicamentos básicos": 31,
+        "Carpas": 9,
+        "Cobijas": 148,
+        "Alimento infantil": 23.3
+      }
+    },
+    {
+      "nombre": "Zona 03",
+      "poblacion": 1900,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 487,
+        "Agua": 11100.0,
+        "Kit de aseo": 527,
+        "Kit de cocina": 453,
+        "Kit de descanso": 345,
+        "Kit primera infancia": 95,
+        "Carpas": 103,
+        "Cobijas": 1232,
+        "Alimento infantil": 160.0
+      }
+    },
+    {
+      "nombre": "Zona 04",
+      "poblacion": 270,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 72,
+        "Kit de aseo": 49,
+        "Kit de cocina": 42,
+        "Kit de descanso": 73,
+        "Kit primera infancia": 17,
+        "Medicamentos básicos": 29,
+        "Carpas": 10,
+        "Cobijas": 150,
+        "Alimento infantil": 22.0
+      }
+    },
+    {
+      "nombre": "Zona 05",
+      "poblacion": 1950,
+      "prioridad": "Baja",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 622,
+        "Agua": 8650.0,
+        "Kit de aseo": 594,
+        "Kit de cocina": 401,
+        "Kit de descanso": 424,
+        "Kit primera infancia": 110,
+        "Medicamentos básicos": 247,
+        "Cobijas": 1234,
+        "Alimento infantil": 150.0
+      }
+    },
+    {
+      "nombre": "Zona 06",
+      "poblacion": 660,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 124,
+        "Agua": 4600.0,
+        "Kit de aseo": 168,
+        "Kit de cocina": 112,
+        "Kit de descanso": 171,
+        "Medicamentos básicos": 63,
+        "Carpas": 42,
+        "Cobijas": 277,
+        "Alimento infantil": 67.1
+      }
+    },
+    {
+      "nombre": "Zona 07",
+      "poblacion": 470,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 146,
+        "Kit de aseo": 148,
+        "Kit de cocina": 111,
+        "Kit de descanso": 150,
+        "Kit primera infancia": 31,
+        "Medicamentos básicos": 39,
+        "Carpas": 27,
+        "Alimento infantil": 48.0
+      }
+    },
+    {
+      "nombre": "Zona 08",
+      "poblacion": 350,
+      "prioridad": "Crítica",
+      "cobertura_minima": 0.1,
+      "demanda": {
+        "Kit de mercado": 62,
+        "Agua": 1960.0,
+        "Kit de aseo": 95,
+        "Kit de cocina": 54,
+        "Kit de descanso": 94,
+        "Kit primera infancia": 23,
+        "Medicamentos básicos": 37,
+        "Carpas": 19,
+        "Cobijas": 124,
+        "Alimento infantil": 27.0
+      }
+    },
+    {
+      "nombre": "Zona 09",
+      "poblacion": 210,
+      "prioridad": "Crítica",
+      "cobertura_minima": 0.1,
+      "demanda": {
+        "Kit de mercado": 64,
+        "Agua": 1000.0,
+        "Kit de aseo": 66,
+        "Kit de cocina": 50,
+        "Kit de descanso": 45,
+        "Kit primera infancia": 11,
+        "Medicamentos básicos": 25,
+        "Carpas": 8,
+        "Cobijas": 102,
+        "Alimento infantil": 20.7
+      }
+    },
+    {
+      "nombre": "Zona 10",
+      "poblacion": 1690,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 422,
+        "Agua": 9880.0,
+        "Kit de aseo": 366,
+        "Kit de cocina": 406,
+        "Kit de descanso": 458,
+        "Kit primera infancia": 73,
+        "Medicamentos básicos": 162,
+        "Cobijas": 1070,
+        "Alimento infantil": 120.0
+      }
+    },
+    {
+      "nombre": "Zona 11",
+      "poblacion": 1760,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 476,
+        "Agua": 9450.0,
+        "Kit de aseo": 539,
+        "Kit de cocina": 351,
+        "Kit primera infancia": 92,
+        "Medicamentos básicos": 203,
+        "Carpas": 97,
+        "Cobijas": 705,
+        "Alimento infantil": 170.0
+      }
+    },
+    {
+      "nombre": "Zona 12",
+      "poblacion": 2580,
+      "prioridad": "Crítica",
+      "cobertura_minima": 0.1,
+      "demanda": {
+        "Kit de mercado": 514,
+        "Agua": 19100.0,
+        "Kit de aseo": 590,
+        "Kit de cocina": 377,
+        "Kit primera infancia": 160,
+        "Medicamentos básicos": 257,
+        "Carpas": 116,
+        "Cobijas": 1587,
+        "Alimento infantil": 190.0
+      }
+    },
+    {
+      "nombre": "Zona 13",
+      "poblacion": 210,
+      "prioridad": "Crítica",
+      "cobertura_minima": 0.1,
+      "demanda": {
+        "Kit de mercado": 57,
+        "Agua": 1480.0,
+        "Kit de aseo": 57,
+        "Kit de cocina": 40,
+        "Kit de descanso": 49,
+        "Kit primera infancia": 13,
+        "Medicamentos básicos": 26,
+        "Carpas": 11,
+        "Cobijas": 107,
+        "Alimento infantil": 17.3
+      }
+    },
+    {
+      "nombre": "Zona 14",
+      "poblacion": 400,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 119,
+        "Agua": 1800.0,
+        "Kit de aseo": 112,
+        "Kit de descanso": 71,
+        "Kit primera infancia": 23,
+        "Carpas": 16,
+        "Cobijas": 191,
+        "Alimento infantil": 35.9
+      }
+    },
+    {
+      "nombre": "Zona 15",
+      "poblacion": 220,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 56,
+        "Agua": 1050.0,
+        "Kit de cocina": 50,
+        "Kit de descanso": 70,
+        "Kit primera infancia": 15,
+        "Medicamentos básicos": 23,
+        "Carpas": 11,
+        "Cobijas": 142,
+        "Alimento infantil": 18.6
+      }
+    },
+    {
+      "nombre": "Zona 16",
+      "poblacion": 2650,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 573,
+        "Kit de aseo": 853,
+        "Kit de cocina": 619,
+        "Kit de descanso": 798,
+        "Kit primera infancia": 195,
+        "Medicamentos básicos": 331,
+        "Carpas": 104,
+        "Cobijas": 1167,
+        "Alimento infantil": 270.0
+      }
+    },
+    {
+      "nombre": "Zona 17",
+      "poblacion": 590,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 110,
+        "Kit de aseo": 183,
+        "Kit de cocina": 84,
+        "Kit de descanso": 159,
+        "Kit primera infancia": 44,
+        "Medicamentos básicos": 75,
+        "Cobijas": 293,
+        "Alimento infantil": 56.1
+      }
+    },
+    {
+      "nombre": "Zona 18",
+      "poblacion": 1670,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Agua": 10870.0,
+        "Kit de aseo": 339,
+        "Kit de cocina": 326,
+        "Kit de descanso": 531,
+        "Kit primera infancia": 72,
+        "Medicamentos básicos": 160,
+        "Carpas": 80,
+        "Cobijas": 735,
+        "Alimento infantil": 190.0
+      }
+    },
+    {
+      "nombre": "Zona 19",
+      "poblacion": 270,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 79,
+        "Agua": 1320.0,
+        "Kit de aseo": 62,
+        "Kit de cocina": 38,
+        "Kit de descanso": 68,
+        "Kit primera infancia": 15,
+        "Medicamentos básicos": 23,
+        "Carpas": 12,
+        "Cobijas": 172,
+        "Alimento infantil": 33.1
+      }
+    },
+    {
+      "nombre": "Zona 20",
+      "poblacion": 320,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 101,
+        "Agua": 1940.0,
+        "Kit de aseo": 63,
+        "Kit de descanso": 58,
+        "Kit primera infancia": 16,
+        "Carpas": 12,
+        "Cobijas": 161
+      }
+    },
+    {
+      "nombre": "Zona 21",
+      "poblacion": 1520,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 274,
+        "Agua": 8420.0,
+        "Kit de aseo": 479,
+        "Kit de cocina": 250,
+        "Kit de descanso": 461,
+        "Kit primera infancia": 115,
+        "Medicamentos básicos": 110,
+        "Carpas": 92,
+        "Cobijas": 721,
+        "Alimento infantil": 150.0
+      }
+    },
+    {
+      "nombre": "Zona 22",
+      "poblacion": 1920,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 380,
+        "Agua": 10230.0,
+        "Kit de aseo": 413,
+        "Kit de descanso": 529,
+        "Kit primera infancia": 126,
+        "Medicamentos básicos": 202,
+        "Carpas": 124,
+        "Cobijas": 1103,
+        "Alimento infantil": 230.0
+      }
+    },
+    {
+      "nombre": "Zona 23",
+      "poblacion": 1230,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 319,
+        "Agua": 8460.0,
+        "Kit de aseo": 228,
+        "Kit de cocina": 271,
+        "Medicamentos básicos": 134,
+        "Carpas": 69,
+        "Cobijas": 670,
+        "Alimento infantil": 100.0
+      }
+    },
+    {
+      "nombre": "Zona 24",
+      "poblacion": 300,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 56,
+        "Agua": 2160.0,
+        "Kit de aseo": 94,
+        "Kit de cocina": 71,
+        "Kit de descanso": 57,
+        "Kit primera infancia": 17,
+        "Carpas": 13,
+        "Cobijas": 108,
+        "Alimento infantil": 22.0
+      }
+    },
+    {
+      "nombre": "Zona 25",
+      "poblacion": 440,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 129,
+        "Agua": 2120.0,
+        "Kit de aseo": 130,
+        "Kit de cocina": 101,
+        "Kit de descanso": 124,
+        "Kit primera infancia": 28,
+        "Medicamentos básicos": 53,
+        "Alimento infantil": 40.7
+      }
+    },
+    {
+      "nombre": "Zona 26",
+      "poblacion": 2770,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 723,
+        "Agua": 20600.0,
+        "Kit de aseo": 636,
+        "Kit de cocina": 659,
+        "Kit de descanso": 884,
+        "Medicamentos básicos": 269,
+        "Carpas": 170,
+        "Cobijas": 1331,
+        "Alimento infantil": 310.0
+      }
+    },
+    {
+      "nombre": "Zona 27",
+      "poblacion": 1390,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 425,
+        "Agua": 6410.0,
+        "Kit de aseo": 269,
+        "Kit de cocina": 280,
+        "Kit de descanso": 389,
+        "Kit primera infancia": 108,
+        "Medicamentos básicos": 169,
+        "Carpas": 70,
+        "Cobijas": 722,
+        "Alimento infantil": 160.0
+      }
+    },
+    {
+      "nombre": "Zona 28",
+      "poblacion": 2330,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 429,
+        "Agua": 14880.0,
+        "Kit de aseo": 469,
+        "Kit de cocina": 604,
+        "Kit de descanso": 440,
+        "Kit primera infancia": 104,
+        "Medicamentos básicos": 277,
+        "Carpas": 145,
+        "Cobijas": 1391,
+        "Alimento infantil": 260.0
+      }
+    },
+    {
+      "nombre": "Zona 29",
+      "poblacion": 270,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 83,
+        "Agua": 1240.0,
+        "Kit de aseo": 81,
+        "Kit de cocina": 53,
+        "Kit de descanso": 79,
+        "Kit primera infancia": 17,
+        "Medicamentos básicos": 20,
+        "Cobijas": 98,
+        "Alimento infantil": 31.0
+      }
+    },
+    {
+      "nombre": "Zona 30",
+      "poblacion": 1450,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 442,
+        "Agua": 9230.0,
+        "Kit de aseo": 402,
+        "Kit de cocina": 261,
+        "Kit de descanso": 288,
+        "Kit primera infancia": 64,
+        "Medicamentos básicos": 137,
+        "Carpas": 74,
+        "Cobijas": 787
+      }
+    },
+    {
+      "nombre": "Zona 31",
+      "poblacion": 500,
+      "prioridad": "Baja",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 88,
+        "Agua": 2590.0,
+        "Kit de aseo": 144,
+        "Kit de cocina": 110,
+        "Kit de descanso": 153,
+        "Kit primera infancia": 21,
+        "Medicamentos básicos": 52,
+        "Cobijas": 198,
+        "Alimento infantil": 51.8
+      }
+    },
+    {
+      "nombre": "Zona 32",
+      "poblacion": 1780,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 540,
+        "Kit de aseo": 487,
+        "Kit de cocina": 442,
+        "Kit de descanso": 504,
+        "Kit primera infancia": 108,
+        "Medicamentos básicos": 227,
+        "Carpas": 80,
+        "Cobijas": 698,
+        "Alimento infantil": 190.0
+      }
+    },
+    {
+      "nombre": "Zona 33",
+      "poblacion": 740,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 152,
+        "Agua": 4960.0,
+        "Kit de cocina": 129,
+        "Kit de descanso": 184,
+        "Kit primera infancia": 42,
+        "Medicamentos básicos": 64,
+        "Cobijas": 361,
+        "Alimento infantil": 80.6
+      }
+    },
+    {
+      "nombre": "Zona 34",
+      "poblacion": 990,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 197,
+        "Agua": 5590.0,
+        "Kit de aseo": 298,
+        "Kit de cocina": 151,
+        "Kit de descanso": 174,
+        "Medicamentos básicos": 116,
+        "Carpas": 56,
+        "Cobijas": 523
+      }
+    },
+    {
+      "nombre": "Zona 35",
+      "poblacion": 2520,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Agua": 18490.0,
+        "Kit de aseo": 685,
+        "Kit de cocina": 404,
+        "Kit de descanso": 456,
+        "Kit primera infancia": 106,
+        "Medicamentos básicos": 279,
+        "Carpas": 164,
+        "Cobijas": 1450,
+        "Alimento infantil": 260.0
+      }
+    },
+    {
+      "nombre": "Zona 36",
+      "poblacion": 570,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 131,
+        "Kit de aseo": 123,
+        "Kit de cocina": 148,
+        "Kit primera infancia": 31,
+        "Medicamentos básicos": 66,
+        "Carpas": 34,
+        "Cobijas": 354,
+        "Alimento infantil": 73.4
+      }
+    },
+    {
+      "nombre": "Zona 37",
+      "poblacion": 700,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 151,
+        "Kit de aseo": 224,
+        "Kit de cocina": 103,
+        "Kit primera infancia": 48,
+        "Medicamentos básicos": 68,
+        "Carpas": 39,
+        "Alimento infantil": 78.0
+      }
+    },
+    {
+      "nombre": "Zona 38",
+      "poblacion": 310,
+      "prioridad": "Crítica",
+      "cobertura_minima": 0.1,
+      "demanda": {
+        "Kit de mercado": 67,
+        "Agua": 1620.0,
+        "Kit de aseo": 74,
+        "Kit de cocina": 77,
+        "Kit de descanso": 72,
+        "Kit primera infancia": 22,
+        "Medicamentos básicos": 29,
+        "Carpas": 16,
+        "Cobijas": 124
+      }
+    },
+    {
+      "nombre": "Zona 39",
+      "poblacion": 320,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 86,
+        "Agua": 1400.0,
+        "Kit de aseo": 103,
+        "Kit de cocina": 80,
+        "Kit de descanso": 85,
+        "Kit primera infancia": 24,
+        "Medicamentos básicos": 35,
+        "Carpas": 17,
+        "Cobijas": 172,
+        "Alimento infantil": 23.8
+      }
+    },
+    {
+      "nombre": "Zona 40",
+      "poblacion": 710,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 230,
+        "Agua": 4150.0,
+        "Kit de aseo": 156,
+        "Kit de cocina": 153,
+        "Kit de descanso": 222,
+        "Kit primera infancia": 53,
+        "Medicamentos básicos": 89,
+        "Carpas": 36,
+        "Alimento infantil": 70.0
+      }
+    },
+    {
+      "nombre": "Zona 41",
+      "poblacion": 460,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 134,
+        "Agua": 2200.0,
+        "Kit de aseo": 89,
+        "Kit de cocina": 112,
+        "Kit de descanso": 91,
+        "Kit primera infancia": 22,
+        "Medicamentos básicos": 47,
+        "Carpas": 21,
+        "Cobijas": 203,
+        "Alimento infantil": 59.1
+      }
+    },
+    {
+      "nombre": "Zona 42",
+      "poblacion": 390,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 117,
+        "Kit de cocina": 81,
+        "Kit de descanso": 122,
+        "Kit primera infancia": 23,
+        "Medicamentos básicos": 48,
+        "Carpas": 17,
+        "Cobijas": 160,
+        "Alimento infantil": 46.0
+      }
+    },
+    {
+      "nombre": "Zona 43",
+      "poblacion": 250,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Agua": 1500.0,
+        "Kit de aseo": 45,
+        "Kit de cocina": 39,
+        "Kit de descanso": 78,
+        "Kit primera infancia": 19,
+        "Medicamentos básicos": 20,
+        "Carpas": 11,
+        "Cobijas": 91,
+        "Alimento infantil": 17.6
+      }
+    },
+    {
+      "nombre": "Zona 44",
+      "poblacion": 480,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 136,
+        "Agua": 3090.0,
+        "Kit de aseo": 114,
+        "Kit de cocina": 115,
+        "Kit de descanso": 100,
+        "Kit primera infancia": 33,
+        "Medicamentos básicos": 46,
+        "Carpas": 31,
+        "Cobijas": 172,
+        "Alimento infantil": 39.3
+      }
+    },
+    {
+      "nombre": "Zona 45",
+      "poblacion": 270,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 79,
+        "Agua": 1970.0,
+        "Kit de cocina": 60,
+        "Kit primera infancia": 20,
+        "Medicamentos básicos": 20,
+        "Carpas": 13,
+        "Cobijas": 159,
+        "Alimento infantil": 29.1
+      }
+    },
+    {
+      "nombre": "Zona 46",
+      "poblacion": 450,
+      "prioridad": "Baja",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 142,
+        "Agua": 2010.0,
+        "Kit de aseo": 87,
+        "Kit de cocina": 92,
+        "Kit de descanso": 117,
+        "Kit primera infancia": 31,
+        "Medicamentos básicos": 48,
+        "Carpas": 29,
+        "Cobijas": 242,
+        "Alimento infantil": 34.0
+      }
+    },
+    {
+      "nombre": "Zona 47",
+      "poblacion": 200,
+      "prioridad": "Crítica",
+      "cobertura_minima": 0.1,
+      "demanda": {
+        "Kit de mercado": 46,
+        "Agua": 1120.0,
+        "Kit de aseo": 48,
+        "Kit de cocina": 48,
+        "Kit de descanso": 42,
+        "Kit primera infancia": 11,
+        "Medicamentos básicos": 18,
+        "Carpas": 12,
+        "Cobijas": 114,
+        "Alimento infantil": 14.4
+      }
+    },
+    {
+      "nombre": "Zona 48",
+      "poblacion": 410,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 132,
+        "Agua": 1810.0,
+        "Kit de aseo": 128,
+        "Kit de cocina": 77,
+        "Kit de descanso": 89,
+        "Kit primera infancia": 23,
+        "Medicamentos básicos": 35,
+        "Carpas": 22,
+        "Cobijas": 205,
+        "Alimento infantil": 40.4
+      }
+    },
+    {
+      "nombre": "Zona 49",
+      "poblacion": 1910,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 458,
+        "Agua": 9620.0,
+        "Kit de aseo": 606,
+        "Kit de cocina": 367,
+        "Kit de descanso": 463,
+        "Kit primera infancia": 125,
+        "Medicamentos básicos": 171,
+        "Carpas": 111,
+        "Cobijas": 1052,
+        "Alimento infantil": 150.0
+      }
+    },
+    {
+      "nombre": "Zona 50",
+      "poblacion": 1720,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 524,
+        "Agua": 10390.0,
+        "Kit de aseo": 377,
+        "Kit de cocina": 302,
+        "Kit de descanso": 501,
+        "Kit primera infancia": 112,
+        "Medicamentos básicos": 217,
+        "Carpas": 109,
+        "Cobijas": 1038,
+        "Alimento infantil": 160.0
+      }
+    },
+    {
+      "nombre": "Zona 51",
+      "poblacion": 440,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 97,
+        "Kit de aseo": 77,
+        "Kit de cocina": 76,
+        "Kit de descanso": 90,
+        "Kit primera infancia": 32,
+        "Medicamentos básicos": 47,
+        "Carpas": 23,
+        "Cobijas": 172,
+        "Alimento infantil": 46.2
+      }
+    },
+    {
+      "nombre": "Zona 52",
+      "poblacion": 270,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 81,
+        "Agua": 1530.0,
+        "Kit de aseo": 67,
+        "Kit de cocina": 66,
+        "Kit de descanso": 81,
+        "Kit primera infancia": 16,
+        "Medicamentos básicos": 34,
+        "Carpas": 11,
+        "Cobijas": 126,
+        "Alimento infantil": 31.0
+      }
+    },
+    {
+      "nombre": "Zona 53",
+      "poblacion": 510,
+      "prioridad": "Baja",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 112,
+        "Agua": 3560.0,
+        "Kit de aseo": 101,
+        "Kit de cocina": 115,
+        "Kit de descanso": 165,
+        "Kit primera infancia": 37,
+        "Medicamentos básicos": 50,
+        "Carpas": 32,
+        "Cobijas": 180,
+        "Alimento infantil": 64.0
+      }
+    },
+    {
+      "nombre": "Zona 54",
+      "poblacion": 2290,
+      "prioridad": "Baja",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 566,
+        "Agua": 11580.0,
+        "Kit de aseo": 442,
+        "Kit de cocina": 426,
+        "Kit de descanso": 406,
+        "Kit primera infancia": 103,
+        "Medicamentos básicos": 283,
+        "Carpas": 88,
+        "Cobijas": 932,
+        "Alimento infantil": 200.0
+      }
+    },
+    {
+      "nombre": "Zona 55",
+      "poblacion": 250,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 68,
+        "Agua": 1930.0,
+        "Kit de aseo": 46,
+        "Kit de cocina": 38,
+        "Kit de descanso": 71,
+        "Kit primera infancia": 18,
+        "Medicamentos básicos": 32,
+        "Carpas": 13,
+        "Cobijas": 106,
+        "Alimento infantil": 31.7
+      }
+    },
+    {
+      "nombre": "Zona 56",
+      "poblacion": 1450,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 317,
+        "Agua": 10570.0,
+        "Kit de aseo": 258,
+        "Kit de cocina": 362,
+        "Kit de descanso": 413,
+        "Kit primera infancia": 78,
+        "Medicamentos básicos": 157,
+        "Carpas": 81,
+        "Cobijas": 516,
+        "Alimento infantil": 180.0
+      }
+    },
+    {
+      "nombre": "Zona 57",
+      "poblacion": 240,
+      "prioridad": "Alta",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 49,
+        "Agua": 1650.0,
+        "Kit de aseo": 67,
+        "Kit de cocina": 53,
+        "Kit de descanso": 51,
+        "Medicamentos básicos": 31,
+        "Carpas": 12,
+        "Cobijas": 132
+      }
+    },
+    {
+      "nombre": "Zona 58",
+      "poblacion": 840,
+      "prioridad": "Crítica",
+      "cobertura_minima": 0.1,
+      "demanda": {
+        "Kit de mercado": 148,
+        "Agua": 5250.0,
+        "Kit de aseo": 177,
+        "Kit de cocina": 138,
+        "Kit de descanso": 172,
+        "Kit primera infancia": 50,
+        "Medicamentos básicos": 73,
+        "Carpas": 47,
+        "Cobijas": 346,
+        "Alimento infantil": 100.0
+      }
+    },
+    {
+      "nombre": "Zona 59",
+      "poblacion": 610,
+      "prioridad": "Media",
+      "cobertura_minima": 0.0,
+      "demanda": {
+        "Kit de mercado": 192,
+        "Agua": 3190.0,
+        "Kit de aseo": 183,
+        "Kit de cocina": 96,
+        "Kit primera infancia": 37,
+        "Medicamentos básicos": 74,
+        "Carpas": 34,
+        "Cobijas": 370
+      }
+    },
+    {
+      "nombre": "Zona 60",
+      "poblacion": 510,
+      "prioridad": "Crítica",
+      "cobertura_minima": 0.1,
+      "demanda": {
+        "Kit de mercado": 129,
+        "Agua": 3570.0,
+        "Kit de aseo": 135,
+        "Kit de cocina": 76,
+        "Kit de descanso": 160,
+        "Kit primera infancia": 37,
+        "Medicamentos básicos": 59,
+        "Carpas": 25,
+        "Alimento infantil": 59.9
+      }
+    }
+  ],
+  "rutas": [
+    {
+      "origen": "Centro A",
+      "destino": "Zona 02",
+      "disponible": false,
+      "costo": 5.3,
+      "capacidad": 186,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 05",
+      "disponible": true,
+      "costo": 8.8,
+      "capacidad": 2441,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 06",
+      "disponible": true,
+      "costo": 8.8,
+      "capacidad": 592,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 07",
+      "disponible": true,
+      "costo": 3.4,
+      "capacidad": 405,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 08",
+      "disponible": true,
+      "costo": 8.4,
+      "capacidad": 428,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 09",
+      "disponible": true,
+      "costo": 2.3,
+      "capacidad": 166,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 11",
+      "disponible": true,
+      "costo": 7.3,
+      "capacidad": 1602,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 12",
+      "disponible": true,
+      "costo": 6.6,
+      "capacidad": 1558,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 13",
+      "disponible": true,
+      "costo": 3.8,
+      "capacidad": 201,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit primera infancia"
+      ]
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 14",
+      "disponible": true,
+      "costo": 2.7,
+      "capacidad": 260,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 15",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 168,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 1.5,
+      "capacidad": 1910,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 17",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 574,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 18",
+      "disponible": true,
+      "costo": 8.5,
+      "capacidad": 1989,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 19",
+      "disponible": true,
+      "costo": 1.6,
+      "capacidad": 258,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 20",
+      "disponible": true,
+      "costo": 3.9,
+      "capacidad": 282,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 21",
+      "disponible": true,
+      "costo": 2.9,
+      "capacidad": 1994,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 23",
+      "disponible": true,
+      "costo": 7.9,
+      "capacidad": 914,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 24",
+      "disponible": true,
+      "costo": 5.3,
+      "capacidad": 399,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 5.6,
+      "capacidad": 472,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 26",
+      "disponible": true,
+      "costo": 6.8,
+      "capacidad": 3713,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 27",
+      "disponible": true,
+      "costo": 6.0,
+      "capacidad": 1340,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 28",
+      "disponible": true,
+      "costo": 6.5,
+      "capacidad": 2257,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 29",
+      "disponible": true,
+      "costo": 6.8,
+      "capacidad": 215,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 30",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 1557,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 32",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 1935,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 33",
+      "disponible": true,
+      "costo": 8.4,
+      "capacidad": 932,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 34",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 782,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 35",
+      "disponible": true,
+      "costo": 3.1,
+      "capacidad": 2924,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 37",
+      "disponible": true,
+      "costo": 7.7,
+      "capacidad": 293,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 38",
+      "disponible": true,
+      "costo": 6.9,
+      "capacidad": 283,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Carpas"
+      ]
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 2.9,
+      "capacidad": 318,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 9.0,
+      "capacidad": 720,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 6.3,
+      "capacidad": 642,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 42",
+      "disponible": true,
+      "costo": 8.9,
+      "capacidad": 248,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 44",
+      "disponible": true,
+      "costo": 6.6,
+      "capacidad": 406,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 45",
+      "disponible": true,
+      "costo": 4.0,
+      "capacidad": 284,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 46",
+      "disponible": true,
+      "costo": 3.4,
+      "capacidad": 583,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 7.7,
+      "capacidad": 262,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 4.9,
+      "capacidad": 317,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 8.9,
+      "capacidad": 1559,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 50",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 2271,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 8.5,
+      "capacidad": 364,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 53",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 600,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 54",
+      "disponible": true,
+      "costo": 4.4,
+      "capacidad": 2891,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 55",
+      "disponible": true,
+      "costo": 6.1,
+      "capacidad": 319,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 56",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 1269,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 57",
+      "disponible": true,
+      "costo": 5.1,
+      "capacidad": 218,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 58",
+      "disponible": true,
+      "costo": 7.9,
+      "capacidad": 1086,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 59",
+      "disponible": true,
+      "costo": 6.9,
+      "capacidad": 560,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro A",
+      "destino": "Zona 60",
+      "disponible": true,
+      "costo": 3.9,
+      "capacidad": 515,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 02",
+      "disponible": true,
+      "costo": 7.2,
+      "capacidad": 219,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 04",
+      "disponible": true,
+      "costo": 4.4,
+      "capacidad": 252,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 06",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 591,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 07",
+      "disponible": true,
+      "costo": 4.3,
+      "capacidad": 431,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 09",
+      "disponible": true,
+      "costo": 6.0,
+      "capacidad": 166,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 1526,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 12",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 2999,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 13",
+      "disponible": true,
+      "costo": 4.5,
+      "capacidad": 199,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 14",
+      "disponible": true,
+      "costo": 5.6,
+      "capacidad": 486,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 15",
+      "disponible": false,
+      "costo": 5.0,
+      "capacidad": 205,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 5.5,
+      "capacidad": 1756,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 17",
+      "disponible": true,
+      "costo": 3.8,
+      "capacidad": 524,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 18",
+      "disponible": true,
+      "costo": 4.1,
+      "capacidad": 1950,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 19",
+      "disponible": true,
+      "costo": 5.1,
+      "capacidad": 364,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 20",
+      "disponible": true,
+      "costo": 6.1,
+      "capacidad": 231,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 21",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 2246,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 22",
+      "disponible": true,
+      "costo": 3.2,
+      "capacidad": 1651,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 23",
+      "disponible": true,
+      "costo": 4.9,
+      "capacidad": 1465,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 4.9,
+      "capacidad": 312,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 26",
+      "disponible": true,
+      "costo": 2.4,
+      "capacidad": 2980,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 27",
+      "disponible": true,
+      "costo": 2.3,
+      "capacidad": 1569,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 28",
+      "disponible": true,
+      "costo": 2.8,
+      "capacidad": 1800,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 29",
+      "disponible": true,
+      "costo": 5.7,
+      "capacidad": 312,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 30",
+      "disponible": true,
+      "costo": 3.3,
+      "capacidad": 1366,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 31",
+      "disponible": true,
+      "costo": 3.0,
+      "capacidad": 572,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Alimento infantil"
+      ]
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 32",
+      "disponible": true,
+      "costo": 4.6,
+      "capacidad": 1544,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 34",
+      "disponible": true,
+      "costo": 2.1,
+      "capacidad": 1226,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de aseo"
+      ]
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 35",
+      "disponible": true,
+      "costo": 3.6,
+      "capacidad": 1910,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 36",
+      "disponible": false,
+      "costo": 1.7,
+      "capacidad": 380,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 37",
+      "disponible": true,
+      "costo": 3.3,
+      "capacidad": 313,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 3.9,
+      "capacidad": 442,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 5.6,
+      "capacidad": 919,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Carpas"
+      ]
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 2.0,
+      "capacidad": 404,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 42",
+      "disponible": true,
+      "costo": 5.7,
+      "capacidad": 372,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 43",
+      "disponible": true,
+      "costo": 3.2,
+      "capacidad": 261,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 44",
+      "disponible": true,
+      "costo": 4.2,
+      "capacidad": 433,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 46",
+      "disponible": true,
+      "costo": 4.4,
+      "capacidad": 665,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 3.8,
+      "capacidad": 180,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 6.0,
+      "capacidad": 367,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 1738,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 50",
+      "disponible": true,
+      "costo": 2.5,
+      "capacidad": 1783,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 51",
+      "disponible": false,
+      "costo": 4.5,
+      "capacidad": 426,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 52",
+      "disponible": true,
+      "costo": 2.9,
+      "capacidad": 280,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 54",
+      "disponible": true,
+      "costo": 5.2,
+      "capacidad": 2396,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 55",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 354,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 56",
+      "disponible": true,
+      "costo": 3.6,
+      "capacidad": 1850,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 57",
+      "disponible": false,
+      "costo": 1.8,
+      "capacidad": 324,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro B",
+      "destino": "Zona 59",
+      "disponible": true,
+      "costo": 3.4,
+      "capacidad": 570,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 01",
+      "disponible": true,
+      "costo": 8.3,
+      "capacidad": 630,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 02",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 292,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 03",
+      "disponible": true,
+      "costo": 6.8,
+      "capacidad": 1786,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 04",
+      "disponible": true,
+      "costo": 3.8,
+      "capacidad": 318,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 05",
+      "disponible": true,
+      "costo": 8.4,
+      "capacidad": 1624,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 06",
+      "disponible": true,
+      "costo": 8.8,
+      "capacidad": 862,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de descanso"
+      ]
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 07",
+      "disponible": true,
+      "costo": 1.4,
+      "capacidad": 353,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 08",
+      "disponible": true,
+      "costo": 7.3,
+      "capacidad": 419,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 09",
+      "disponible": true,
+      "costo": 2.7,
+      "capacidad": 243,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 3.6,
+      "capacidad": 1860,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 11",
+      "disponible": true,
+      "costo": 8.0,
+      "capacidad": 2003,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 13",
+      "disponible": true,
+      "costo": 4.9,
+      "capacidad": 264,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 14",
+      "disponible": true,
+      "costo": 4.5,
+      "capacidad": 351,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 15",
+      "disponible": true,
+      "costo": 7.0,
+      "capacidad": 214,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 3073,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 18",
+      "disponible": true,
+      "costo": 7.5,
+      "capacidad": 1931,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 19",
+      "disponible": true,
+      "costo": 3.4,
+      "capacidad": 321,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 20",
+      "disponible": true,
+      "costo": 5.7,
+      "capacidad": 203,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 22",
+      "disponible": true,
+      "costo": 5.0,
+      "capacidad": 1954,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 23",
+      "disponible": true,
+      "costo": 8.0,
+      "capacidad": 1203,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 24",
+      "disponible": false,
+      "costo": 5.6,
+      "capacidad": 418,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 3.6,
+      "capacidad": 448,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 29",
+      "disponible": true,
+      "costo": 7.7,
+      "capacidad": 205,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 30",
+      "disponible": true,
+      "costo": 3.6,
+      "capacidad": 1470,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 31",
+      "disponible": true,
+      "costo": 5.6,
+      "capacidad": 602,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 32",
+      "disponible": true,
+      "costo": 3.9,
+      "capacidad": 1888,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 34",
+      "disponible": true,
+      "costo": 4.0,
+      "capacidad": 909,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 36",
+      "disponible": true,
+      "costo": 4.4,
+      "capacidad": 324,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 37",
+      "disponible": true,
+      "costo": 6.8,
+      "capacidad": 422,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 38",
+      "disponible": false,
+      "costo": 6.7,
+      "capacidad": 232,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 3.7,
+      "capacidad": 413,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 9.0,
+      "capacidad": 805,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 5.6,
+      "capacidad": 394,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 42",
+      "disponible": false,
+      "costo": 9.0,
+      "capacidad": 337,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 43",
+      "disponible": false,
+      "costo": 2.7,
+      "capacidad": 297,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 44",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 548,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 45",
+      "disponible": false,
+      "costo": 2.0,
+      "capacidad": 276,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 46",
+      "disponible": true,
+      "costo": 4.5,
+      "capacidad": 504,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 7.3,
+      "capacidad": 209,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 6.4,
+      "capacidad": 417,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 7.4,
+      "capacidad": 1759,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 360,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Carpas"
+      ]
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 52",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 315,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 53",
+      "disponible": true,
+      "costo": 4.9,
+      "capacidad": 790,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 54",
+      "disponible": true,
+      "costo": 2.5,
+      "capacidad": 1489,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 55",
+      "disponible": true,
+      "costo": 4.6,
+      "capacidad": 388,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 56",
+      "disponible": true,
+      "costo": 5.5,
+      "capacidad": 1294,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 57",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 253,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 58",
+      "disponible": true,
+      "costo": 8.2,
+      "capacidad": 611,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 59",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 471,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro C",
+      "destino": "Zona 60",
+      "disponible": true,
+      "costo": 3.0,
+      "capacidad": 390,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 01",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 507,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 02",
+      "disponible": true,
+      "costo": 5.0,
+      "capacidad": 178,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 03",
+      "disponible": true,
+      "costo": 7.3,
+      "capacidad": 1873,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 04",
+      "disponible": true,
+      "costo": 6.0,
+      "capacidad": 199,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 05",
+      "disponible": true,
+      "costo": 5.5,
+      "capacidad": 1415,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 07",
+      "disponible": false,
+      "costo": 4.8,
+      "capacidad": 461,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Cobijas"
+      ]
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 08",
+      "disponible": false,
+      "costo": 5.8,
+      "capacidad": 401,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 09",
+      "disponible": true,
+      "costo": 5.5,
+      "capacidad": 259,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 4.1,
+      "capacidad": 2068,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 11",
+      "disponible": true,
+      "costo": 4.1,
+      "capacidad": 1886,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Alimento infantil"
+      ]
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 12",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 2695,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 15",
+      "disponible": false,
+      "costo": 3.2,
+      "capacidad": 215,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de cocina"
+      ]
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 4.4,
+      "capacidad": 3085,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 17",
+      "disponible": true,
+      "costo": 1.6,
+      "capacidad": 418,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 20",
+      "disponible": true,
+      "costo": 4.1,
+      "capacidad": 226,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 22",
+      "disponible": true,
+      "costo": 5.3,
+      "capacidad": 2555,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 23",
+      "disponible": false,
+      "costo": 4.4,
+      "capacidad": 1298,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 6.4,
+      "capacidad": 340,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 26",
+      "disponible": true,
+      "costo": 4.1,
+      "capacidad": 3343,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 27",
+      "disponible": true,
+      "costo": 4.5,
+      "capacidad": 1203,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 28",
+      "disponible": true,
+      "costo": 5.0,
+      "capacidad": 2969,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 29",
+      "disponible": true,
+      "costo": 3.9,
+      "capacidad": 351,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 30",
+      "disponible": true,
+      "costo": 5.1,
+      "capacidad": 1879,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 32",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 2381,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 33",
+      "disponible": false,
+      "costo": 6.1,
+      "capacidad": 803,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 34",
+      "disponible": true,
+      "costo": 4.1,
+      "capacidad": 947,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 35",
+      "disponible": true,
+      "costo": 2.4,
+      "capacidad": 2357,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 37",
+      "disponible": false,
+      "costo": 5.0,
+      "capacidad": 471,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 38",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 309,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 2.5,
+      "capacidad": 392,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 5.5,
+      "capacidad": 971,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 3.6,
+      "capacidad": 338,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de mercado"
+      ]
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 42",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 335,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 43",
+      "disponible": true,
+      "costo": 3.2,
+      "capacidad": 262,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 44",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 502,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 46",
+      "disponible": true,
+      "costo": 2.5,
+      "capacidad": 610,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 4.3,
+      "capacidad": 255,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 3.8,
+      "capacidad": 547,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 7.0,
+      "capacidad": 2875,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 50",
+      "disponible": true,
+      "costo": 2.1,
+      "capacidad": 2258,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 6.6,
+      "capacidad": 417,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 52",
+      "disponible": true,
+      "costo": 4.9,
+      "capacidad": 288,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 53",
+      "disponible": true,
+      "costo": 1.5,
+      "capacidad": 501,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 54",
+      "disponible": true,
+      "costo": 6.1,
+      "capacidad": 2572,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 55",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 374,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 57",
+      "disponible": true,
+      "costo": 2.4,
+      "capacidad": 271,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de aseo"
+      ]
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 58",
+      "disponible": true,
+      "costo": 4.4,
+      "capacidad": 613,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro D",
+      "destino": "Zona 59",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 697,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de cocina"
+      ]
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 01",
+      "disponible": true,
+      "costo": 9.8,
+      "capacidad": 599,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 02",
+      "disponible": false,
+      "costo": 8.4,
+      "capacidad": 326,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 04",
+      "disponible": true,
+      "costo": 4.0,
+      "capacidad": 217,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 05",
+      "disponible": true,
+      "costo": 9.8,
+      "capacidad": 2771,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 06",
+      "disponible": true,
+      "costo": 10.3,
+      "capacidad": 569,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 07",
+      "disponible": true,
+      "costo": 2.8,
+      "capacidad": 564,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 08",
+      "disponible": true,
+      "costo": 8.4,
+      "capacidad": 417,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 09",
+      "disponible": true,
+      "costo": 3.2,
+      "capacidad": 240,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 4.9,
+      "capacidad": 1634,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 12",
+      "disponible": true,
+      "costo": 6.3,
+      "capacidad": 2653,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 13",
+      "disponible": true,
+      "costo": 6.5,
+      "capacidad": 262,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 14",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 410,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 15",
+      "disponible": true,
+      "costo": 8.6,
+      "capacidad": 316,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 3002,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 17",
+      "disponible": true,
+      "costo": 7.0,
+      "capacidad": 553,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 19",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 358,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 20",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 238,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 21",
+      "disponible": true,
+      "costo": 2.3,
+      "capacidad": 1689,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 23",
+      "disponible": true,
+      "costo": 9.6,
+      "capacidad": 1073,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 24",
+      "disponible": true,
+      "costo": 7.3,
+      "capacidad": 259,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 3.4,
+      "capacidad": 560,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 26",
+      "disponible": true,
+      "costo": 7.2,
+      "capacidad": 2629,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de aseo"
+      ]
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 28",
+      "disponible": true,
+      "costo": 6.0,
+      "capacidad": 2024,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 29",
+      "disponible": true,
+      "costo": 9.3,
+      "capacidad": 264,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 31",
+      "disponible": false,
+      "costo": 7.2,
+      "capacidad": 673,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 33",
+      "disponible": true,
+      "costo": 8.0,
+      "capacidad": 553,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 34",
+      "disponible": false,
+      "costo": 5.2,
+      "capacidad": 963,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 35",
+      "disponible": true,
+      "costo": 5.2,
+      "capacidad": 2724,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 37",
+      "disponible": true,
+      "costo": 8.0,
+      "capacidad": 370,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 38",
+      "disponible": true,
+      "costo": 8.2,
+      "capacidad": 330,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 5.3,
+      "capacidad": 358,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 10.5,
+      "capacidad": 651,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 7.0,
+      "capacidad": 560,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 42",
+      "disponible": true,
+      "costo": 10.5,
+      "capacidad": 441,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 43",
+      "disponible": true,
+      "costo": 4.3,
+      "capacidad": 237,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 44",
+      "disponible": true,
+      "costo": 5.0,
+      "capacidad": 635,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 45",
+      "disponible": true,
+      "costo": 2.7,
+      "capacidad": 179,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 8.7,
+      "capacidad": 212,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 7.9,
+      "capacidad": 610,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 8.2,
+      "capacidad": 2648,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 50",
+      "disponible": true,
+      "costo": 6.8,
+      "capacidad": 2394,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 7.9,
+      "capacidad": 473,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 53",
+      "disponible": true,
+      "costo": 6.5,
+      "capacidad": 544,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 54",
+      "disponible": true,
+      "costo": 2.0,
+      "capacidad": 2351,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 55",
+      "disponible": true,
+      "costo": 5.6,
+      "capacidad": 309,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 56",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 2273,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 57",
+      "disponible": false,
+      "costo": 6.2,
+      "capacidad": 181,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 59",
+      "disponible": true,
+      "costo": 8.3,
+      "capacidad": 565,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro E",
+      "destino": "Zona 60",
+      "disponible": true,
+      "costo": 1.9,
+      "capacidad": 428,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 01",
+      "disponible": true,
+      "costo": 4.2,
+      "capacidad": 573,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 02",
+      "disponible": true,
+      "costo": 8.0,
+      "capacidad": 261,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 03",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 2003,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 04",
+      "disponible": false,
+      "costo": 5.2,
+      "capacidad": 233,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit primera infancia"
+      ]
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 05",
+      "disponible": true,
+      "costo": 3.6,
+      "capacidad": 1455,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 06",
+      "disponible": true,
+      "costo": 4.5,
+      "capacidad": 974,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de mercado"
+      ]
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 07",
+      "disponible": true,
+      "costo": 5.5,
+      "capacidad": 522,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 08",
+      "disponible": true,
+      "costo": 2.8,
+      "capacidad": 457,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de descanso"
+      ]
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 09",
+      "disponible": true,
+      "costo": 7.3,
+      "capacidad": 278,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 6.6,
+      "capacidad": 2153,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 11",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 1163,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 12",
+      "disponible": true,
+      "costo": 2.5,
+      "capacidad": 2152,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de cocina"
+      ]
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 13",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 257,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 14",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 429,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 15",
+      "disponible": true,
+      "costo": 5.2,
+      "capacidad": 209,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 6.8,
+      "capacidad": 2676,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 17",
+      "disponible": true,
+      "costo": 4.5,
+      "capacidad": 539,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Agua"
+      ]
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 20",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 265,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 21",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 1285,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 22",
+      "disponible": true,
+      "costo": 3.3,
+      "capacidad": 1451,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 23",
+      "disponible": true,
+      "costo": 4.3,
+      "capacidad": 1007,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 24",
+      "disponible": true,
+      "costo": 3.8,
+      "capacidad": 301,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 5.8,
+      "capacidad": 569,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 26",
+      "disponible": true,
+      "costo": 1.1,
+      "capacidad": 2955,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 27",
+      "disponible": true,
+      "costo": 2.8,
+      "capacidad": 1634,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 28",
+      "disponible": true,
+      "costo": 2.9,
+      "capacidad": 3067,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 29",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 334,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 30",
+      "disponible": true,
+      "costo": 4.2,
+      "capacidad": 1620,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 31",
+      "disponible": true,
+      "costo": 3.3,
+      "capacidad": 574,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 32",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 1698,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 33",
+      "disponible": true,
+      "costo": 3.2,
+      "capacidad": 806,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 35",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 1903,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 36",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 477,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 37",
+      "disponible": false,
+      "costo": 2.1,
+      "capacidad": 398,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 38",
+      "disponible": true,
+      "costo": 2.7,
+      "capacidad": 236,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 753,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 42",
+      "disponible": true,
+      "costo": 5.0,
+      "capacidad": 357,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 43",
+      "disponible": true,
+      "costo": 4.5,
+      "capacidad": 235,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 44",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 540,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 45",
+      "disponible": true,
+      "costo": 5.5,
+      "capacidad": 264,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 46",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 658,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 2.8,
+      "capacidad": 210,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 603,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 4.1,
+      "capacidad": 2317,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 50",
+      "disponible": true,
+      "costo": 2.9,
+      "capacidad": 1719,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 3.7,
+      "capacidad": 450,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 52",
+      "disponible": false,
+      "costo": 1.9,
+      "capacidad": 328,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 53",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 469,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 55",
+      "disponible": false,
+      "costo": 3.0,
+      "capacidad": 314,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Carpas"
+      ]
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 56",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 2283,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 57",
+      "disponible": false,
+      "costo": 2.7,
+      "capacidad": 216,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 58",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 647,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 59",
+      "disponible": true,
+      "costo": 2.9,
+      "capacidad": 514,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro F",
+      "destino": "Zona 60",
+      "disponible": true,
+      "costo": 7.8,
+      "capacidad": 594,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 01",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 668,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Carpas"
+      ]
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 02",
+      "disponible": true,
+      "costo": 5.6,
+      "capacidad": 339,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 04",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 176,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 05",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 1647,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 06",
+      "disponible": true,
+      "costo": 7.2,
+      "capacidad": 764,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 07",
+      "disponible": true,
+      "costo": 2.8,
+      "capacidad": 450,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 09",
+      "disponible": false,
+      "costo": 3.5,
+      "capacidad": 191,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 2.8,
+      "capacidad": 1717,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 11",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 1227,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 13",
+      "disponible": true,
+      "costo": 3.2,
+      "capacidad": 330,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 14",
+      "disponible": true,
+      "costo": 3.3,
+      "capacidad": 424,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 15",
+      "disponible": true,
+      "costo": 5.2,
+      "capacidad": 284,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 2.9,
+      "capacidad": 2643,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 17",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 590,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 18",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 1612,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 19",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 225,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 20",
+      "disponible": true,
+      "costo": 4.3,
+      "capacidad": 218,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 21",
+      "disponible": true,
+      "costo": 3.3,
+      "capacidad": 1625,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 22",
+      "disponible": true,
+      "costo": 5.0,
+      "capacidad": 1871,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 23",
+      "disponible": false,
+      "costo": 6.4,
+      "capacidad": 1469,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 24",
+      "disponible": true,
+      "costo": 3.9,
+      "capacidad": 259,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 575,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 26",
+      "disponible": true,
+      "costo": 5.0,
+      "capacidad": 4152,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 27",
+      "disponible": true,
+      "costo": 4.3,
+      "capacidad": 2112,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 28",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 2021,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 30",
+      "disponible": true,
+      "costo": 4.0,
+      "capacidad": 1693,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 31",
+      "disponible": true,
+      "costo": 4.0,
+      "capacidad": 520,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 32",
+      "disponible": true,
+      "costo": 4.9,
+      "capacidad": 1422,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 33",
+      "disponible": true,
+      "costo": 6.6,
+      "capacidad": 661,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 34",
+      "disponible": true,
+      "costo": 3.7,
+      "capacidad": 787,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 35",
+      "disponible": true,
+      "costo": 1.8,
+      "capacidad": 1933,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 36",
+      "disponible": true,
+      "costo": 3.8,
+      "capacidad": 570,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 37",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 437,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 38",
+      "disponible": true,
+      "costo": 5.2,
+      "capacidad": 229,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 1.9,
+      "capacidad": 435,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 7.5,
+      "capacidad": 934,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 4.5,
+      "capacidad": 421,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 42",
+      "disponible": true,
+      "costo": 7.4,
+      "capacidad": 442,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 43",
+      "disponible": true,
+      "costo": 1.5,
+      "capacidad": 157,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 45",
+      "disponible": true,
+      "costo": 3.3,
+      "capacidad": 315,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 46",
+      "disponible": true,
+      "costo": 2.8,
+      "capacidad": 656,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de aseo"
+      ]
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 206,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 355,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de mercado"
+      ]
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 7.2,
+      "capacidad": 1696,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 6.8,
+      "capacidad": 323,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 52",
+      "disponible": true,
+      "costo": 5.5,
+      "capacidad": 438,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 53",
+      "disponible": true,
+      "costo": 3.2,
+      "capacidad": 514,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 54",
+      "disponible": true,
+      "costo": 4.2,
+      "capacidad": 2846,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 56",
+      "disponible": false,
+      "costo": 5.5,
+      "capacidad": 1859,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 57",
+      "disponible": true,
+      "costo": 3.3,
+      "capacidad": 298,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 58",
+      "disponible": true,
+      "costo": 6.5,
+      "capacidad": 1104,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 59",
+      "disponible": true,
+      "costo": 5.3,
+      "capacidad": 461,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro G",
+      "destino": "Zona 60",
+      "disponible": true,
+      "costo": 4.6,
+      "capacidad": 684,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 01",
+      "disponible": true,
+      "costo": 4.6,
+      "capacidad": 456,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 02",
+      "disponible": true,
+      "costo": 3.9,
+      "capacidad": 349,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 03",
+      "disponible": true,
+      "costo": 9.3,
+      "capacidad": 2784,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 04",
+      "disponible": true,
+      "costo": 8.4,
+      "capacidad": 221,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 05",
+      "disponible": true,
+      "costo": 6.0,
+      "capacidad": 1847,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 06",
+      "disponible": true,
+      "costo": 5.1,
+      "capacidad": 959,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 08",
+      "disponible": true,
+      "costo": 7.2,
+      "capacidad": 430,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 09",
+      "disponible": true,
+      "costo": 7.2,
+      "capacidad": 278,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Alimento infantil"
+      ]
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 1833,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 11",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 1411,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 12",
+      "disponible": true,
+      "costo": 6.9,
+      "capacidad": 1819,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 13",
+      "disponible": true,
+      "costo": 3.2,
+      "capacidad": 321,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 14",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 388,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 5.6,
+      "capacidad": 3435,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 18",
+      "disponible": true,
+      "costo": 7.2,
+      "capacidad": 2214,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 19",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 371,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 20",
+      "disponible": true,
+      "costo": 4.0,
+      "capacidad": 300,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 21",
+      "disponible": true,
+      "costo": 7.4,
+      "capacidad": 1754,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 22",
+      "disponible": true,
+      "costo": 7.5,
+      "capacidad": 1737,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 8.7,
+      "capacidad": 559,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 26",
+      "disponible": true,
+      "costo": 5.7,
+      "capacidad": 4605,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 27",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 1132,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 28",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 2025,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 30",
+      "disponible": true,
+      "costo": 7.4,
+      "capacidad": 1625,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 31",
+      "disponible": true,
+      "costo": 3.4,
+      "capacidad": 437,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 32",
+      "disponible": true,
+      "costo": 8.6,
+      "capacidad": 1959,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 33",
+      "disponible": true,
+      "costo": 7.8,
+      "capacidad": 729,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 34",
+      "disponible": false,
+      "costo": 6.4,
+      "capacidad": 881,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 35",
+      "disponible": false,
+      "costo": 4.4,
+      "capacidad": 1942,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 36",
+      "disponible": true,
+      "costo": 6.0,
+      "capacidad": 514,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 37",
+      "disponible": true,
+      "costo": 6.5,
+      "capacidad": 468,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 38",
+      "disponible": true,
+      "costo": 4.4,
+      "capacidad": 220,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 4.3,
+      "capacidad": 458,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 5.3,
+      "capacidad": 595,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit primera infancia"
+      ]
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 5.3,
+      "capacidad": 436,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 42",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 282,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 43",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 264,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 44",
+      "disponible": true,
+      "costo": 8.5,
+      "capacidad": 729,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 45",
+      "disponible": true,
+      "costo": 7.4,
+      "capacidad": 286,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 46",
+      "disponible": true,
+      "costo": 3.6,
+      "capacidad": 656,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 5.1,
+      "capacidad": 204,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 2.8,
+      "capacidad": 429,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 8.8,
+      "capacidad": 2303,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 50",
+      "disponible": false,
+      "costo": 3.9,
+      "capacidad": 2645,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 8.4,
+      "capacidad": 251,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 52",
+      "disponible": true,
+      "costo": 6.6,
+      "capacidad": 360,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 55",
+      "disponible": true,
+      "costo": 7.0,
+      "capacidad": 375,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 56",
+      "disponible": true,
+      "costo": 7.9,
+      "capacidad": 2025,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 57",
+      "disponible": true,
+      "costo": 4.6,
+      "capacidad": 260,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 58",
+      "disponible": true,
+      "costo": 3.6,
+      "capacidad": 720,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 59",
+      "disponible": true,
+      "costo": 4.2,
+      "capacidad": 655,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro H",
+      "destino": "Zona 60",
+      "disponible": true,
+      "costo": 8.7,
+      "capacidad": 499,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 01",
+      "disponible": true,
+      "costo": 7.5,
+      "capacidad": 392,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 02",
+      "disponible": false,
+      "costo": 3.6,
+      "capacidad": 278,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 03",
+      "disponible": true,
+      "costo": 9.2,
+      "capacidad": 1921,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 04",
+      "disponible": true,
+      "costo": 7.0,
+      "capacidad": 161,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 05",
+      "disponible": true,
+      "costo": 8.3,
+      "capacidad": 2001,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 06",
+      "disponible": true,
+      "costo": 8.0,
+      "capacidad": 931,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 07",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 514,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 08",
+      "disponible": true,
+      "costo": 8.4,
+      "capacidad": 298,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 2.0,
+      "capacidad": 1708,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 12",
+      "disponible": true,
+      "costo": 7.0,
+      "capacidad": 2887,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit primera infancia"
+      ]
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 13",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 216,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 14",
+      "disponible": true,
+      "costo": 1.1,
+      "capacidad": 361,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 2.2,
+      "capacidad": 3083,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 17",
+      "disponible": true,
+      "costo": 3.7,
+      "capacidad": 427,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 18",
+      "disponible": true,
+      "costo": 8.5,
+      "capacidad": 1449,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 19",
+      "disponible": true,
+      "costo": 2.2,
+      "capacidad": 367,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 20",
+      "disponible": false,
+      "costo": 2.2,
+      "capacidad": 255,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 21",
+      "disponible": true,
+      "costo": 4.5,
+      "capacidad": 1263,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 22",
+      "disponible": true,
+      "costo": 7.2,
+      "capacidad": 2307,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 23",
+      "disponible": true,
+      "costo": 6.9,
+      "capacidad": 1397,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 24",
+      "disponible": true,
+      "costo": 4.5,
+      "capacidad": 220,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 6.9,
+      "capacidad": 480,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 26",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 3045,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit primera infancia"
+      ]
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 28",
+      "disponible": true,
+      "costo": 7.0,
+      "capacidad": 2347,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 29",
+      "disponible": false,
+      "costo": 5.4,
+      "capacidad": 381,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 30",
+      "disponible": true,
+      "costo": 6.3,
+      "capacidad": 1647,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 31",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 451,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 32",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 1832,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 33",
+      "disponible": true,
+      "costo": 8.6,
+      "capacidad": 885,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 34",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 1207,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 35",
+      "disponible": true,
+      "costo": 3.0,
+      "capacidad": 2512,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 36",
+      "disponible": false,
+      "costo": 5.9,
+      "capacidad": 425,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 37",
+      "disponible": true,
+      "costo": 7.7,
+      "capacidad": 465,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 38",
+      "disponible": true,
+      "costo": 6.3,
+      "capacidad": 396,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 444,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 40",
+      "disponible": false,
+      "costo": 8.2,
+      "capacidad": 1043,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 397,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 42",
+      "disponible": true,
+      "costo": 7.9,
+      "capacidad": 244,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 43",
+      "disponible": true,
+      "costo": 3.8,
+      "capacidad": 247,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 44",
+      "disponible": true,
+      "costo": 7.6,
+      "capacidad": 694,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 45",
+      "disponible": true,
+      "costo": 5.3,
+      "capacidad": 293,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 7.2,
+      "capacidad": 296,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 3.2,
+      "capacidad": 613,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 9.3,
+      "capacidad": 2804,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 8.9,
+      "capacidad": 299,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 52",
+      "disponible": true,
+      "costo": 7.4,
+      "capacidad": 327,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 53",
+      "disponible": true,
+      "costo": 4.2,
+      "capacidad": 777,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de descanso"
+      ]
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 54",
+      "disponible": true,
+      "costo": 6.0,
+      "capacidad": 2786,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 55",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 307,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Agua"
+      ]
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 56",
+      "disponible": true,
+      "costo": 7.7,
+      "capacidad": 1211,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 57",
+      "disponible": true,
+      "costo": 4.9,
+      "capacidad": 198,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 58",
+      "disponible": true,
+      "costo": 6.8,
+      "capacidad": 852,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 59",
+      "disponible": true,
+      "costo": 6.3,
+      "capacidad": 383,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro I",
+      "destino": "Zona 60",
+      "disponible": true,
+      "costo": 5.6,
+      "capacidad": 388,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 01",
+      "disponible": true,
+      "costo": 8.0,
+      "capacidad": 763,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 02",
+      "disponible": true,
+      "costo": 2.5,
+      "capacidad": 193,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 03",
+      "disponible": true,
+      "costo": 10.5,
+      "capacidad": 2182,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 04",
+      "disponible": true,
+      "costo": 8.3,
+      "capacidad": 160,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 05",
+      "disponible": true,
+      "costo": 9.0,
+      "capacidad": 1820,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 07",
+      "disponible": true,
+      "costo": 6.1,
+      "capacidad": 370,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 08",
+      "disponible": true,
+      "costo": 9.5,
+      "capacidad": 268,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 09",
+      "disponible": true,
+      "costo": 5.1,
+      "capacidad": 204,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 3.2,
+      "capacidad": 1858,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Medicamentos básicos"
+      ]
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 11",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 1519,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 12",
+      "disponible": true,
+      "costo": 8.2,
+      "capacidad": 3021,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 14",
+      "disponible": false,
+      "costo": 2.3,
+      "capacidad": 428,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 15",
+      "disponible": true,
+      "costo": 5.1,
+      "capacidad": 197,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 3.4,
+      "capacidad": 3122,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 17",
+      "disponible": false,
+      "costo": 4.4,
+      "capacidad": 370,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 18",
+      "disponible": true,
+      "costo": 9.5,
+      "capacidad": 2050,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 20",
+      "disponible": true,
+      "costo": 1.7,
+      "capacidad": 357,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 21",
+      "disponible": true,
+      "costo": 5.8,
+      "capacidad": 1443,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 22",
+      "disponible": true,
+      "costo": 8.5,
+      "capacidad": 2085,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 24",
+      "disponible": true,
+      "costo": 5.3,
+      "capacidad": 306,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 8.3,
+      "capacidad": 325,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 26",
+      "disponible": true,
+      "costo": 7.8,
+      "capacidad": 2770,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 27",
+      "disponible": true,
+      "costo": 7.7,
+      "capacidad": 1691,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 29",
+      "disponible": false,
+      "costo": 5.4,
+      "capacidad": 277,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 30",
+      "disponible": true,
+      "costo": 7.7,
+      "capacidad": 1374,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 32",
+      "disponible": true,
+      "costo": 8.5,
+      "capacidad": 1843,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 33",
+      "disponible": true,
+      "costo": 9.8,
+      "capacidad": 822,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de descanso"
+      ]
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 34",
+      "disponible": true,
+      "costo": 7.2,
+      "capacidad": 688,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 35",
+      "disponible": true,
+      "costo": 4.2,
+      "capacidad": 1684,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Medicamentos básicos"
+      ]
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 36",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 438,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 38",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 401,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 3.9,
+      "capacidad": 266,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 8.7,
+      "capacidad": 704,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 7.3,
+      "capacidad": 372,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 44",
+      "disponible": true,
+      "costo": 8.9,
+      "capacidad": 717,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 45",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 174,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 8.0,
+      "capacidad": 267,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 10.5,
+      "capacidad": 1928,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 50",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 2081,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 10.1,
+      "capacidad": 305,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 52",
+      "disponible": true,
+      "costo": 8.5,
+      "capacidad": 364,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 53",
+      "disponible": true,
+      "costo": 5.2,
+      "capacidad": 715,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 54",
+      "disponible": true,
+      "costo": 7.3,
+      "capacidad": 2688,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 57",
+      "disponible": true,
+      "costo": 6.0,
+      "capacidad": 303,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 58",
+      "disponible": true,
+      "costo": 7.2,
+      "capacidad": 1001,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro J",
+      "destino": "Zona 59",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 447,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 01",
+      "disponible": true,
+      "costo": 5.1,
+      "capacidad": 538,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 02",
+      "disponible": true,
+      "costo": 4.6,
+      "capacidad": 220,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 03",
+      "disponible": true,
+      "costo": 7.7,
+      "capacidad": 1741,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 04",
+      "disponible": true,
+      "costo": 6.3,
+      "capacidad": 227,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 05",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 2473,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 07",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 524,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 08",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 428,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 09",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 198,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 3.8,
+      "capacidad": 1594,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 11",
+      "disponible": true,
+      "costo": 4.1,
+      "capacidad": 1249,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 12",
+      "disponible": true,
+      "costo": 5.2,
+      "capacidad": 1598,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 13",
+      "disponible": true,
+      "costo": 2.0,
+      "capacidad": 177,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 14",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 401,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 15",
+      "disponible": true,
+      "costo": 3.1,
+      "capacidad": 279,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 4.1,
+      "capacidad": 2374,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 17",
+      "disponible": true,
+      "costo": 1.5,
+      "capacidad": 362,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 20",
+      "disponible": true,
+      "costo": 3.7,
+      "capacidad": 376,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 21",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 1528,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 22",
+      "disponible": true,
+      "costo": 5.7,
+      "capacidad": 2105,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 23",
+      "disponible": true,
+      "costo": 4.6,
+      "capacidad": 1410,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 24",
+      "disponible": true,
+      "costo": 2.1,
+      "capacidad": 244,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 6.6,
+      "capacidad": 332,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 26",
+      "disponible": true,
+      "costo": 4.5,
+      "capacidad": 3866,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 28",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 3457,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 29",
+      "disponible": true,
+      "costo": 3.8,
+      "capacidad": 371,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 32",
+      "disponible": true,
+      "costo": 6.5,
+      "capacidad": 1238,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 33",
+      "disponible": true,
+      "costo": 6.6,
+      "capacidad": 845,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 34",
+      "disponible": true,
+      "costo": 4.4,
+      "capacidad": 934,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 35",
+      "disponible": true,
+      "costo": 2.3,
+      "capacidad": 1882,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 36",
+      "disponible": false,
+      "costo": 4.2,
+      "capacidad": 383,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de descanso"
+      ]
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 37",
+      "disponible": true,
+      "costo": 5.5,
+      "capacidad": 346,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 2.4,
+      "capacidad": 265,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 5.8,
+      "capacidad": 554,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 4.0,
+      "capacidad": 415,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 42",
+      "disponible": true,
+      "costo": 5.6,
+      "capacidad": 303,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 43",
+      "disponible": true,
+      "costo": 3.3,
+      "capacidad": 294,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 44",
+      "disponible": true,
+      "costo": 6.5,
+      "capacidad": 710,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 45",
+      "disponible": true,
+      "costo": 5.2,
+      "capacidad": 201,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 46",
+      "disponible": true,
+      "costo": 2.1,
+      "capacidad": 458,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 293,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 3.4,
+      "capacidad": 561,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 7.4,
+      "capacidad": 2628,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 7.0,
+      "capacidad": 308,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 52",
+      "disponible": true,
+      "costo": 5.3,
+      "capacidad": 243,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 53",
+      "disponible": true,
+      "costo": 1.9,
+      "capacidad": 573,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Cobijas"
+      ]
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 54",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 2206,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 55",
+      "disponible": true,
+      "costo": 5.1,
+      "capacidad": 348,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 56",
+      "disponible": true,
+      "costo": 6.1,
+      "capacidad": 2017,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 58",
+      "disponible": true,
+      "costo": 4.6,
+      "capacidad": 952,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 59",
+      "disponible": true,
+      "costo": 3.9,
+      "capacidad": 702,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro K",
+      "destino": "Zona 60",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 627,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 01",
+      "disponible": true,
+      "costo": 7.3,
+      "capacidad": 612,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 02",
+      "disponible": true,
+      "costo": 9.8,
+      "capacidad": 311,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 03",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 1766,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 04",
+      "disponible": true,
+      "costo": 2.8,
+      "capacidad": 170,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 06",
+      "disponible": true,
+      "costo": 7.6,
+      "capacidad": 795,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 07",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 325,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 08",
+      "disponible": true,
+      "costo": 4.3,
+      "capacidad": 459,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 09",
+      "disponible": true,
+      "costo": 6.9,
+      "capacidad": 202,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 7.3,
+      "capacidad": 2230,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 11",
+      "disponible": true,
+      "costo": 8.4,
+      "capacidad": 1530,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 12",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 2749,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 13",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 295,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 14",
+      "disponible": true,
+      "costo": 7.8,
+      "capacidad": 368,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 15",
+      "disponible": true,
+      "costo": 7.9,
+      "capacidad": 200,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 17",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 450,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 18",
+      "disponible": true,
+      "costo": 4.6,
+      "capacidad": 1386,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 19",
+      "disponible": true,
+      "costo": 7.0,
+      "capacidad": 299,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 21",
+      "disponible": false,
+      "costo": 5.9,
+      "capacidad": 1505,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 22",
+      "disponible": true,
+      "costo": 1.8,
+      "capacidad": 2391,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 23",
+      "disponible": true,
+      "costo": 7.4,
+      "capacidad": 1341,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 24",
+      "disponible": true,
+      "costo": 6.3,
+      "capacidad": 309,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 425,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 26",
+      "disponible": true,
+      "costo": 4.2,
+      "capacidad": 4095,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 27",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 1149,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 28",
+      "disponible": true,
+      "costo": 2.2,
+      "capacidad": 2810,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 29",
+      "disponible": true,
+      "costo": 8.6,
+      "capacidad": 277,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 30",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 1845,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 31",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 349,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 32",
+      "disponible": true,
+      "costo": 2.9,
+      "capacidad": 1303,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 33",
+      "disponible": true,
+      "costo": 3.6,
+      "capacidad": 850,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 34",
+      "disponible": false,
+      "costo": 3.0,
+      "capacidad": 860,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 35",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 3084,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 36",
+      "disponible": true,
+      "costo": 3.2,
+      "capacidad": 495,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 37",
+      "disponible": true,
+      "costo": 4.2,
+      "capacidad": 447,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 38",
+      "disponible": true,
+      "costo": 5.8,
+      "capacidad": 244,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 265,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 7.7,
+      "capacidad": 948,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 4.3,
+      "capacidad": 650,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 42",
+      "disponible": true,
+      "costo": 8.1,
+      "capacidad": 403,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 44",
+      "disponible": true,
+      "costo": 1.8,
+      "capacidad": 404,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 45",
+      "disponible": true,
+      "costo": 4.3,
+      "capacidad": 225,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 46",
+      "disponible": true,
+      "costo": 6.9,
+      "capacidad": 655,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 5.8,
+      "capacidad": 177,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 8.7,
+      "capacidad": 471,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 2399,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 50",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 2287,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 3.3,
+      "capacidad": 283,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 52",
+      "disponible": true,
+      "costo": 3.6,
+      "capacidad": 298,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 54",
+      "disponible": false,
+      "costo": 4.7,
+      "capacidad": 2364,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 55",
+      "disponible": true,
+      "costo": 2.3,
+      "capacidad": 220,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 56",
+      "disponible": true,
+      "costo": 1.8,
+      "capacidad": 1909,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 57",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 292,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 58",
+      "disponible": true,
+      "costo": 7.9,
+      "capacidad": 1059,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro L",
+      "destino": "Zona 60",
+      "disponible": true,
+      "costo": 6.5,
+      "capacidad": 646,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 01",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 709,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 02",
+      "disponible": false,
+      "costo": 4.1,
+      "capacidad": 314,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 03",
+      "disponible": true,
+      "costo": 8.4,
+      "capacidad": 2415,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 05",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 1582,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 06",
+      "disponible": true,
+      "costo": 5.3,
+      "capacidad": 566,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 07",
+      "disponible": true,
+      "costo": 5.7,
+      "capacidad": 492,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 08",
+      "disponible": true,
+      "costo": 6.6,
+      "capacidad": 436,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 09",
+      "disponible": false,
+      "costo": 6.1,
+      "capacidad": 300,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 4.3,
+      "capacidad": 1842,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 13",
+      "disponible": true,
+      "costo": 2.2,
+      "capacidad": 257,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 15",
+      "disponible": true,
+      "costo": 2.3,
+      "capacidad": 189,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 4.6,
+      "capacidad": 3109,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 17",
+      "disponible": true,
+      "costo": 1.5,
+      "capacidad": 463,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 18",
+      "disponible": true,
+      "costo": 6.6,
+      "capacidad": 1448,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 20",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 329,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 21",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 1986,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 22",
+      "disponible": true,
+      "costo": 6.5,
+      "capacidad": 2246,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de descanso"
+      ]
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 23",
+      "disponible": true,
+      "costo": 4.2,
+      "capacidad": 1280,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 24",
+      "disponible": true,
+      "costo": 2.2,
+      "capacidad": 274,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 7.5,
+      "capacidad": 553,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 26",
+      "disponible": true,
+      "costo": 5.0,
+      "capacidad": 4516,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 28",
+      "disponible": true,
+      "costo": 6.1,
+      "capacidad": 2810,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 29",
+      "disponible": true,
+      "costo": 2.9,
+      "capacidad": 294,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 30",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 1976,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 31",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 684,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 32",
+      "disponible": true,
+      "costo": 7.4,
+      "capacidad": 1390,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 34",
+      "disponible": true,
+      "costo": 5.3,
+      "capacidad": 1116,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 35",
+      "disponible": false,
+      "costo": 3.2,
+      "capacidad": 3188,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 36",
+      "disponible": true,
+      "costo": 5.0,
+      "capacidad": 468,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 37",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 444,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 38",
+      "disponible": true,
+      "costo": 4.0,
+      "capacidad": 235,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 3.1,
+      "capacidad": 314,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 5.5,
+      "capacidad": 874,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 4.6,
+      "capacidad": 531,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 42",
+      "disponible": true,
+      "costo": 5.2,
+      "capacidad": 388,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Alimento infantil"
+      ]
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 44",
+      "disponible": false,
+      "costo": 7.4,
+      "capacidad": 637,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 45",
+      "disponible": true,
+      "costo": 6.2,
+      "capacidad": 266,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 46",
+      "disponible": true,
+      "costo": 2.5,
+      "capacidad": 444,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 289,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 2.8,
+      "capacidad": 571,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 8.0,
+      "capacidad": 1806,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 50",
+      "disponible": true,
+      "costo": 3.0,
+      "capacidad": 2429,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 7.6,
+      "capacidad": 471,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 52",
+      "disponible": true,
+      "costo": 5.8,
+      "capacidad": 400,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 53",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 519,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 54",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 2105,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 56",
+      "disponible": true,
+      "costo": 6.9,
+      "capacidad": 2268,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 57",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 298,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 58",
+      "disponible": true,
+      "costo": 4.1,
+      "capacidad": 719,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro M",
+      "destino": "Zona 60",
+      "disponible": true,
+      "costo": 7.5,
+      "capacidad": 664,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 01",
+      "disponible": true,
+      "costo": 1.8,
+      "capacidad": 719,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Cobijas"
+      ]
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 02",
+      "disponible": true,
+      "costo": 8.2,
+      "capacidad": 202,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 03",
+      "disponible": true,
+      "costo": 7.1,
+      "capacidad": 1811,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 04",
+      "disponible": true,
+      "costo": 8.0,
+      "capacidad": 240,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 05",
+      "disponible": true,
+      "costo": 1.7,
+      "capacidad": 1954,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 06",
+      "disponible": true,
+      "costo": 1.8,
+      "capacidad": 737,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 07",
+      "disponible": false,
+      "costo": 8.0,
+      "capacidad": 551,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 08",
+      "disponible": true,
+      "costo": 4.1,
+      "capacidad": 403,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 09",
+      "disponible": true,
+      "costo": 9.4,
+      "capacidad": 230,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 8.2,
+      "capacidad": 1958,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 11",
+      "disponible": false,
+      "costo": 4.2,
+      "capacidad": 1216,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 12",
+      "disponible": true,
+      "costo": 5.3,
+      "capacidad": 2852,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 13",
+      "disponible": true,
+      "costo": 6.3,
+      "capacidad": 229,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 14",
+      "disponible": false,
+      "costo": 8.0,
+      "capacidad": 374,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 15",
+      "disponible": true,
+      "costo": 4.8,
+      "capacidad": 216,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 8.5,
+      "capacidad": 2248,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 17",
+      "disponible": true,
+      "costo": 5.2,
+      "capacidad": 392,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 18",
+      "disponible": true,
+      "costo": 3.8,
+      "capacidad": 1730,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de mercado"
+      ]
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 20",
+      "disponible": false,
+      "costo": 7.9,
+      "capacidad": 245,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 21",
+      "disponible": true,
+      "costo": 9.1,
+      "capacidad": 2183,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 23",
+      "disponible": true,
+      "costo": 2.5,
+      "capacidad": 1223,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 24",
+      "disponible": true,
+      "costo": 4.4,
+      "capacidad": 298,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Alimento infantil"
+      ]
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 25",
+      "disponible": true,
+      "costo": 8.6,
+      "capacidad": 479,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 26",
+      "disponible": true,
+      "costo": 3.8,
+      "capacidad": 4484,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 27",
+      "disponible": true,
+      "costo": 5.6,
+      "capacidad": 1561,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 28",
+      "disponible": true,
+      "costo": 5.7,
+      "capacidad": 2117,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 29",
+      "disponible": true,
+      "costo": 5.0,
+      "capacidad": 284,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 31",
+      "disponible": false,
+      "costo": 4.1,
+      "capacidad": 490,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 32",
+      "disponible": true,
+      "costo": 8.2,
+      "capacidad": 1981,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 33",
+      "disponible": false,
+      "costo": 4.9,
+      "capacidad": 729,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de mercado"
+      ]
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 34",
+      "disponible": true,
+      "costo": 5.8,
+      "capacidad": 698,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 35",
+      "disponible": true,
+      "costo": 6.4,
+      "capacidad": 1847,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 36",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 527,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 37",
+      "disponible": true,
+      "costo": 3.7,
+      "capacidad": 473,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 6.6,
+      "capacidad": 388,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 1.9,
+      "capacidad": 896,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 3.9,
+      "capacidad": 380,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 42",
+      "disponible": true,
+      "costo": 2.4,
+      "capacidad": 432,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 43",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 227,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 44",
+      "disponible": true,
+      "costo": 7.5,
+      "capacidad": 595,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 45",
+      "disponible": true,
+      "costo": 8.1,
+      "capacidad": 195,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Medicamentos básicos"
+      ]
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 46",
+      "disponible": true,
+      "costo": 6.5,
+      "capacidad": 598,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 2.1,
+      "capacidad": 224,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 7.0,
+      "capacidad": 484,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 2118,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 50",
+      "disponible": true,
+      "costo": 4.2,
+      "capacidad": 1987,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 5.6,
+      "capacidad": 247,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Kit de mercado"
+      ]
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 52",
+      "disponible": true,
+      "costo": 4.2,
+      "capacidad": 407,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 54",
+      "disponible": true,
+      "costo": 9.0,
+      "capacidad": 1753,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 55",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 397,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 56",
+      "disponible": true,
+      "costo": 6.1,
+      "capacidad": 1802,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 57",
+      "disponible": true,
+      "costo": 4.7,
+      "capacidad": 298,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 58",
+      "disponible": true,
+      "costo": 3.0,
+      "capacidad": 897,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 59",
+      "disponible": true,
+      "costo": 2.6,
+      "capacidad": 615,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro N",
+      "destino": "Zona 60",
+      "disponible": true,
+      "costo": 10.3,
+      "capacidad": 396,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 02",
+      "disponible": true,
+      "costo": 9.0,
+      "capacidad": 280,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 03",
+      "disponible": true,
+      "costo": 7.8,
+      "capacidad": 2812,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 04",
+      "disponible": true,
+      "costo": 4.5,
+      "capacidad": 254,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 05",
+      "disponible": true,
+      "costo": 10.5,
+      "capacidad": 1974,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 06",
+      "disponible": false,
+      "costo": 11.1,
+      "capacidad": 739,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 07",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 562,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 08",
+      "disponible": true,
+      "costo": 9.1,
+      "capacidad": 384,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 09",
+      "disponible": true,
+      "costo": 3.5,
+      "capacidad": 305,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 10",
+      "disponible": true,
+      "costo": 5.4,
+      "capacidad": 2300,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 12",
+      "disponible": true,
+      "costo": 7.0,
+      "capacidad": 2615,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 14",
+      "disponible": true,
+      "costo": 6.4,
+      "capacidad": 449,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 16",
+      "disponible": true,
+      "costo": 5.2,
+      "capacidad": 2603,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 18",
+      "disponible": true,
+      "costo": 9.3,
+      "capacidad": 1254,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 20",
+      "disponible": true,
+      "costo": 7.6,
+      "capacidad": 231,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 21",
+      "disponible": true,
+      "costo": 2.9,
+      "capacidad": 1212,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 22",
+      "disponible": true,
+      "costo": 6.5,
+      "capacidad": 2225,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 23",
+      "disponible": true,
+      "costo": 10.3,
+      "capacidad": 1333,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 24",
+      "disponible": false,
+      "costo": 8.0,
+      "capacidad": 231,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 25",
+      "disponible": false,
+      "costo": 3.9,
+      "capacidad": 534,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 27",
+      "disponible": true,
+      "costo": 6.4,
+      "capacidad": 1900,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 28",
+      "disponible": true,
+      "costo": 6.7,
+      "capacidad": 2891,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 29",
+      "disponible": true,
+      "costo": 10.0,
+      "capacidad": 326,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 30",
+      "disponible": true,
+      "costo": 5.0,
+      "capacidad": 1947,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 31",
+      "disponible": true,
+      "costo": 8.0,
+      "capacidad": 448,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 34",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 666,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 35",
+      "disponible": true,
+      "costo": 5.9,
+      "capacidad": 3048,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": [
+        "Alimento infantil"
+      ]
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 36",
+      "disponible": true,
+      "costo": 6.3,
+      "capacidad": 357,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 37",
+      "disponible": true,
+      "costo": 8.7,
+      "capacidad": 516,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 38",
+      "disponible": true,
+      "costo": 9.0,
+      "capacidad": 327,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 39",
+      "disponible": true,
+      "costo": 6.0,
+      "capacidad": 429,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 40",
+      "disponible": true,
+      "costo": 11.3,
+      "capacidad": 850,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 41",
+      "disponible": true,
+      "costo": 7.7,
+      "capacidad": 589,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 42",
+      "disponible": true,
+      "costo": 11.3,
+      "capacidad": 316,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 43",
+      "disponible": true,
+      "costo": 5.1,
+      "capacidad": 194,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 44",
+      "disponible": true,
+      "costo": 5.6,
+      "capacidad": 650,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 45",
+      "disponible": true,
+      "costo": 3.4,
+      "capacidad": 328,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 46",
+      "disponible": true,
+      "costo": 6.8,
+      "capacidad": 640,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 47",
+      "disponible": true,
+      "costo": 9.5,
+      "capacidad": 236,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 48",
+      "disponible": true,
+      "costo": 8.5,
+      "capacidad": 586,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 49",
+      "disponible": true,
+      "costo": 8.8,
+      "capacidad": 2667,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 50",
+      "disponible": true,
+      "costo": 7.6,
+      "capacidad": 2564,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 51",
+      "disponible": true,
+      "costo": 8.5,
+      "capacidad": 342,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 52",
+      "disponible": false,
+      "costo": 8.1,
+      "capacidad": 250,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 53",
+      "disponible": true,
+      "costo": 7.3,
+      "capacidad": 738,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 55",
+      "disponible": true,
+      "costo": 6.3,
+      "capacidad": 215,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 56",
+      "disponible": true,
+      "costo": 6.9,
+      "capacidad": 1599,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 57",
+      "disponible": true,
+      "costo": 7.0,
+      "capacidad": 265,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 58",
+      "disponible": true,
+      "costo": 10.6,
+      "capacidad": 611,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 59",
+      "disponible": true,
+      "costo": 9.0,
+      "capacidad": 721,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    },
+    {
+      "origen": "Centro O",
+      "destino": "Zona 60",
+      "disponible": true,
+      "costo": 1.9,
+      "capacidad": 488,
+      "envio_minimo": 0.0,
+      "tipos_excluidos": []
+    }
+  ],
+  "parametros": {
+    "presupuesto_transporte": null,
+    "carga_total_max": null,
+    "peso_costo": null,
+    "tiempo_limite": 60.0,
+    "gap_relativo": 1e-06
+  }
+}
