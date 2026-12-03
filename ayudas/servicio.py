@@ -1,4 +1,3 @@
-"""Orquestación: Datos → Validación → Modelo → Solver → Solución → Interpretación."""
 from __future__ import annotations
 
 import time

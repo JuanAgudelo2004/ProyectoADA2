@@ -1,4 +1,3 @@
-"""Entidades del dominio. No dependen del solver ni de la interfaz."""
 from __future__ import annotations
 
 from dataclasses import dataclass, field

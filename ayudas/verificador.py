@@ -1,9 +1,3 @@
-"""Verificación INDEPENDIENTE de la solución.
-
-No usa PuLP ni el modelo construido: recalcula desde los datos del escenario cada una de
-las restricciones del enunciado (1-10) y las adicionales. Sirve como prueba de que el
-modelo construido automáticamente es coherente con las reglas del negocio.
-"""
 from __future__ import annotations
 
 from .modelo_datos import Escenario

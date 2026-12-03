@@ -1,19 +1,3 @@
-"""Lectura y escritura de escenarios.
-
-Formatos soportados
--------------------
-* JSON: un solo archivo con todo el escenario.
-* CSV : una carpeta con varios archivos (separador coma o punto y coma):
-    tipos_ayuda.csv   nombre,unidad,divisible,peso_carga,importancia
-    prioridades.csv   nombre,peso
-    centros.csv       nombre,activo,despacho_max
-    inventarios.csv   centro,tipo,cantidad,reserva
-    zonas.csv         nombre,poblacion,prioridad,cobertura_minima
-    demandas.csv      zona,tipo,cantidad
-    rutas.csv         origen,destino,disponible,costo,capacidad,envio_minimo,tipos_excluidos
-    parametros.csv    clave,valor            (opcional)
-Los errores de formato se reportan con archivo y número de fila.
-"""
 from __future__ import annotations
 
 import csv

@@ -34,7 +34,6 @@ class PestanaOptimizar(ttk.Frame):
         self.b_val.pack(side="left", padx=4)
         self.b_opt = ttk.Button(barra, text="▶  Optimizar distribución", command=self.optimizar)
         self.b_opt.pack(side="left", padx=4)
-        ttk.Button(barra, text="Ver modelo matemático (.lp)", command=self.ver_modelo).pack(side="left", padx=4)
         self.progreso = ttk.Progressbar(barra, mode="indeterminate", length=140)
         self.progreso.pack(side="right")
         self.log = scrolledtext.ScrolledText(self, height=20, font=("TkFixedFont", 10), wrap="word")
@@ -112,26 +111,6 @@ class PestanaOptimizar(ttk.Frame):
             self.b_opt.state(["!disabled"])
         else:
             self.after(80, self._sondear)
-
-    def ver_modelo(self):
-        informe = validar(self.app.esc)
-        if not informe.es_valido:
-            self.log.delete("1.0", "end")
-            self.escribir("Corrija los errores antes de construir el modelo.", "err")
-            return self._mostrar_informe(informe)
-        modelo = construir_modelo(self.app.esc)
-        with tempfile.TemporaryDirectory() as tmp:
-            ruta = os.path.join(tmp, "modelo.lp")
-            modelo.exportar_lp(ruta)
-            with open(ruta, encoding="utf-8") as f:
-                texto = f.read()
-        ventana = tk.Toplevel(self)
-        ventana.title("Modelo matemático generado automáticamente (formato LP)")
-        ventana.geometry("900x640")
-        ttk.Label(ventana, text=modelo.resumen(), font=("TkDefaultFont", 10, "bold")).pack(anchor="w", padx=8, pady=4)
-        caja = scrolledtext.ScrolledText(ventana, font=("TkFixedFont", 9), wrap="none")
-        caja.pack(fill="both", expand=True, padx=8, pady=4)
-        caja.insert("1.0", texto)
 
         def guardar():
             ruta_d = filedialog.asksaveasfilename(defaultextension=".lp", filetypes=[("Modelo LP", "*.lp")],

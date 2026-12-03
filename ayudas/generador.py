@@ -1,4 +1,3 @@
-"""Generación de escenarios de prueba (reproducibles mediante semilla) y escenarios de ejemplo."""
 from __future__ import annotations
 
 import math

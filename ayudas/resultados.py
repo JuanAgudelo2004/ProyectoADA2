@@ -1,4 +1,3 @@
-"""Interpretación de la solución: convierte valores de variables en indicadores de negocio."""
 from __future__ import annotations
 
 import csv

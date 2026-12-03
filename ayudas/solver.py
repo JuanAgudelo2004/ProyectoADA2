@@ -1,4 +1,3 @@
-"""Ejecución del solver sobre el modelo construido (CBC por defecto; HiGHS alternativo)."""
 from __future__ import annotations
 
 import time

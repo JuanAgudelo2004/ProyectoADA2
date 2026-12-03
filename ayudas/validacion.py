@@ -1,8 +1,3 @@
-"""Validación de la información del escenario antes de construir el modelo.
-
-Devuelve errores (impiden optimizar) y advertencias (se puede optimizar,
-pero el usuario debe saberlo), siempre con mensajes comprensibles.
-"""
 from __future__ import annotations
 
 from dataclasses import dataclass, field

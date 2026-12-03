@@ -1,22 +1,3 @@
-"""Construcción AUTOMÁTICA del modelo matemático a partir de un Escenario.
-
-Formulación (detalle y justificación en el informe, secciones 3-9)
--------------------------------------------------------------------
-Conjuntos     C centros activos, Z zonas, T tipos de ayuda.
-Arcos         A = {(c,z,t) : ruta c->z disponible, t no excluido, d_zt>0, y existe
-                 inventario despachable de t en c}
-Variables     x_czt >= 0   unidades del tipo t enviadas de c a z
-                          (entera si t es indivisible, continua si es divisible)
-              u_cz in {0,1} ruta usada (solo si la ruta tiene envío mínimo > 0)
-
-Objetivo      max  sum_{(z,t)} v_zt * y_zt  -  lambda * sum_{(c,z,t)} cu_czt * x_czt
-              con  y_zt = sum_c x_czt   y   v_zt = pi_z * alpha_t * n_z / d_zt
-
-Restricciones (1) inventario  (2) despacho  (3) capacidad de ruta  (4) rutas
-              bloqueadas (no se crean variables)  (5) y_zt <= d_zt  (8) x >= 0
-              (9) integralidad  + adicionales: reserva, cobertura mínima,
-              envío mínimo por ruta, presupuesto, carga global, exclusiones.
-"""
 from __future__ import annotations
 
 import math
